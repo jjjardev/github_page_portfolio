@@ -100,7 +100,7 @@ h2{
 .mc-shots{display:flex;gap:12px;align-items:flex-start;justify-content:center}
 .shot{flex:1;max-width:190px;border:2px solid var(--line);border-radius:16px;padding:6px;background:#000}
 .shot img{display:block;width:100%;border-radius:10px}
-.why{color:var(--muted);font-size:13.5px;margin-bottom:18px}
+.why{color:var(--muted);font-size:13.5px;font-style:italic;padding-left:12px;border-left:2px solid var(--line);margin-bottom:18px}
 .why-label{color:var(--accent);font-size:10px;letter-spacing:1.5px;text-transform:uppercase;margin-right:8px}
 dl.meta{margin-top:4px}
 dl.meta div{padding:7px 0;border-top:1px solid var(--line)}
