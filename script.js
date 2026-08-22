@@ -21,17 +21,27 @@
 
 (function(){
   var e=document.getElementById("email");
-  if(e){
-    e.addEventListener("click",function(){
-      var t=document.createElement("textarea");
-      t.value=e.getAttribute("data-addr")||"";
-      t.style.position="fixed";t.style.opacity="0";
-      document.body.appendChild(t);t.select();
-      try{document.execCommand("copy");}catch(x){}
-      document.body.removeChild(t);
-      var orig=e.textContent;
+  if(!e)return;
+  e.setAttribute("aria-live","polite");
+  var addr=e.getAttribute("data-addr")||"";
+  var legacyCopy=function(){
+    var t=document.createElement("textarea");
+    t.value=addr;
+    t.style.position="fixed";t.style.opacity="0";
+    document.body.appendChild(t);t.select();
+    try{document.execCommand("copy");}catch(x){}
+    document.body.removeChild(t);
+  };
+  e.addEventListener("click",function(){
+    var done=function(){
+      e.classList.add("copied");
       e.textContent="copied to clipboard";
-      setTimeout(function(){e.textContent=orig;},1200);
-    });
-  }
+      setTimeout(function(){e.classList.remove("copied");e.textContent=addr;},1400);
+    };
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(addr).then(done,function(){legacyCopy();done();});
+    }else{
+      legacyCopy();done();
+    }
+  });
 })();
