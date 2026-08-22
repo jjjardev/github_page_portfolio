@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://jjjardev.github.io/github_page_portfolio/sitemap.xml

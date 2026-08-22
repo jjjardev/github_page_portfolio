@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>404 &middot; Jessie James T. Jarder</title>
+<meta name="robots" content="noindex">
+<style>
+  :root{--panel:#0b0b0e;--line:#1d1d24;--ink:#ece7f6;--muted:#8a8a98;--accent:#8b5cf6}
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{background:#000}
+  body{
+    background:#000;color:var(--ink);
+    font-family:ui-monospace,"SF Mono","JetBrains Mono","Fira Code","IBM Plex Mono",Menlo,Consolas,monospace;
+    font-size:15px;line-height:1.75;-webkit-font-smoothing:antialiased;
+    min-height:100vh;display:flex;align-items:center;justify-content:center;padding:28px;
+  }
+  .box{max-width:560px;width:100%;border:1px solid var(--line);border-radius:4px;background:var(--panel);overflow:hidden}
+  .bar{display:flex;justify-content:space-between;font-size:11px;color:var(--muted);padding:10px 18px;border-bottom:1px solid var(--line);letter-spacing:.5px}
+  .bar b{color:var(--accent);font-weight:400}
+  .body{padding:34px 30px}
+  .cmd{color:var(--muted)}
+  .cmd b{color:var(--accent);font-weight:700}
+  .err{color:var(--ink);margin:14px 0 6px;word-break:break-all}
+  .err::before{content:"zsh: no matches found: ";color:var(--muted)}
+  p{color:var(--muted);font-size:13.5px;margin-bottom:24px}
+  a.btn{
+    display:inline-block;padding:9px 16px;border:1px solid var(--line);border-radius:2px;
+    color:var(--ink);text-decoration:none;font-size:13px;
+  }
+  a.btn:hover{color:var(--accent);border-color:var(--accent)}
+</style>
+</head>
+<body>
+<main class="box">
+  <div class="bar"><b>~/portfolio/jjjardev</b><span>404</span></div>
+  <div class="body">
+    <div class="cmd"><b>$</b> cat ./<span id="path"></span></div>
+    <div class="err" id="err">this page</div>
+    <p>The file you asked for isn't in the vault. Everything that exists is one directory away.</p>
+    <a class="btn" href="/github_page_portfolio/">cd ~/portfolio/jjjardev</a>
+  </div>
+</main>
+<script>
+(function(){
+  var p=decodeURIComponent(location.pathname.replace(/^\/+|\/+$/g,""))||"this page";
+  document.getElementById("path").textContent=p.split("/").pop();
+  document.getElementById("err").textContent=p||"this page";
+})();
+</script>
+</body>
+</html>

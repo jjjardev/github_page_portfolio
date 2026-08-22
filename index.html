@@ -7,28 +7,53 @@
 <meta name="description" content="Jessie James T. Jarder, ML Builder. Low-resource Philippine language NLP, on-device AI, agent tooling. Projects: FiliSenti, HoardCore, HiliSenti, TagaSenti, TalaKo.">
 <link rel="canonical" href="https://jjjardev.github.io/github_page_portfolio/">
 <link rel="icon" href='data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><rect width="32" height="32" fill="%238b5cf6"/><text x="16" y="23" font-family="monospace" font-size="19" font-weight="700" fill="%23000000" text-anchor="middle">J</text></svg>'>
+<meta name="theme-color" content="#000000">
 <meta property="og:title" content="Jessie James T. Jarder &middot; ML Builder">
 <meta property="og:description" content="ML Builder working on low-resource Philippine language NLP, on-device AI, and agent tooling. FiliSenti, HoardCore, HiliSenti, TagaSenti, TalaKo.">
 <meta property="og:type" content="profile">
 <meta property="og:url" content="https://jjjardev.github.io/github_page_portfolio/">
-<meta property="og:image" content="https://cdn.jsdelivr.net/gh/jjjardev/github_page_portfolio@main/logo.png">
+<meta property="og:image" content="https://jjjardev.github.io/github_page_portfolio/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Terminal-style banner: Jessie James T. Jarder, ML Builder - On-Device AI - Low-Resource NLP">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Jessie James T. Jarder &middot; ML Builder">
+<meta name="twitter:description" content="Low-resource Philippine language NLP, on-device AI, agent tooling. FiliSenti, HoardCore, HiliSenti, TagaSenti, TalaKo.">
+<meta name="twitter:image" content="https://jjjardev.github.io/github_page_portfolio/og.png">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
+<a class="skip" href="#projects">skip to content</a>
 <div id="stars" aria-hidden="true"></div>
 
-<div class="termbar">
+<div class="termbar" id="top">
   <div class="termbar-in">
     <span class="path">~/portfolio/jjjardev</span>
-    <span>GMT+8 &middot; Negros Occidental</span>
+    <span><span id="clock">--:--:--</span>&nbsp;GMT+8 &middot; Negros Occidental</span>
   </div>
 </div>
+
+<nav class="nav" aria-label="Section navigation">
+  <div class="nav-in">
+    <a class="nav-brand" href="#top">~jjjardev</a>
+    <div class="nav-links">
+      <a href="#projects">~/projects</a>
+      <a href="#skills">~/skills</a>
+      <a href="#journey">~/journey</a>
+      <a href="#contact">~/contact</a>
+    </div>
+  </div>
+  <div class="nav-progress" aria-hidden="true"></div>
+</nav>
 
 <header class="hero">
   <div class="container">
     <div class="eyebrow">$ whoami</div>
-    <h1>Jessie James T. Jarder<span class="cursor" aria-hidden="true"></span></h1>
-    <div class="tagline">ML Builder &middot; On-Device AI &middot; Low-Resource NLP</div>
+    <h1>Jessie James T. Jarder</h1>
+    <div class="tagline">
+      <span class="sr-only">ML Builder &middot; On-Device AI &middot; Low-Resource NLP</span>
+      <span id="typed" aria-hidden="true">ML Builder &middot; On-Device AI &middot; Low-Resource NLP</span><span class="cursor" aria-hidden="true"></span>
+    </div>
     <p>I build language technology for low-resource Philippine languages.</p>
     <p>I take projects end to end, from data to shipped app.</p>
     <p>I'm based in Negros Occidental, Philippines.</p>
@@ -84,10 +109,10 @@
             </dl>
           </div>
           <div class="mc-side">
-            <img src="https://cdn.jsdelivr.net/gh/jjjardev/github_page_portfolio@main/logo.png" loading="lazy" alt="FiliSenti logo" class="logo-img">
+            <img src="https://cdn.jsdelivr.net/gh/jjjardev/github_page_portfolio@main/logo.png" loading="lazy" decoding="async" width="512" height="512" alt="FiliSenti logo" class="logo-img">
             <div class="mc-shots">
-            <figure class="shot"><img src="https://cdn.jsdelivr.net/gh/jjjardev/github_page_portfolio@main/shot1.jpg" loading="lazy" alt="FiliSenti app sentiment analysis screen"></figure>
-            <figure class="shot"><img src="https://cdn.jsdelivr.net/gh/jjjardev/github_page_portfolio@main/shot2.jpg" loading="lazy" alt="FiliSenti app sentiment analysis screen"></figure>
+            <figure class="shot"><img src="https://cdn.jsdelivr.net/gh/jjjardev/github_page_portfolio@main/shot1.jpg" loading="lazy" decoding="async" width="500" height="1139" alt="FiliSenti app sentiment analysis screen"></figure>
+            <figure class="shot"><img src="https://cdn.jsdelivr.net/gh/jjjardev/github_page_portfolio@main/shot2.jpg" loading="lazy" decoding="async" width="500" height="1139" alt="FiliSenti app sentiment analysis screen"></figure>
             </div>
             <p class="shots-cap">app ui preview</p>
           </div>
@@ -196,17 +221,121 @@
           </div>
         </article>
       </div>
+
+      <div class="impact-wrap">
+        <div class="stat-label">research impact</div>
+        <div class="impact-scroll">
+          <table class="impact">
+            <caption class="sr-only">Research artifacts and their key metrics</caption>
+            <thead>
+              <tr><th scope="col">artifact</th><th scope="col">type</th><th scope="col">scale</th><th scope="col">key metric</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>FiliSenti</td><td>model + app</td><td>59,023 sentences</td><td>0.8915 macro F1</td></tr>
+              <tr><td>HiliSenti v1</td><td>dataset</td><td>23,337 sentences</td><td>0.934 F1 &middot; DOI</td></tr>
+              <tr><td>TagaSenti</td><td>dataset</td><td>35,686 sentences</td><td>0.849 test F1</td></tr>
+              <tr><td>HoardCore</td><td>agent toolkit</td><td>single-file core</td><td>machine-verified [V] claims</td></tr>
+              <tr><td>TalaKo</td><td>mobile app</td><td>offline APK</td><td>works with zero connectivity</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
     </div>
   </section>
 
   <section id="skills" class="section">
     <div class="container">
       <h2>Skills</h2>
-      <div class="skills-copy">
-        <p><strong>End-to-end ML pipelines.</strong> I curate datasets, fine-tune XLM-RoBERTa-family models with PyTorch and Hugging Face Transformers, and quantize them to INT8 ONNX.</p>
-        <p><strong>On-device mobile.</strong> I build with Flutter and Dart, run inference through ONNX Runtime, and store data in SQLite.</p>
-        <p><strong>Agent tooling &amp; retrieval.</strong> I build local-first infrastructure for AI agents: SQLite FTS5 hybrid search, ONNX-quantized embedding models, plugin systems, and research loops whose citations are machine-verified.</p>
-        <p><strong>Infrastructure.</strong> I deployed a production Ubuntu Server for my university &mdash; Apache, MySQL, internal DNS, and student records integration. My whole ML pipeline runs on Google Colab.</p>
+      <p class="skills-hint"><b>$</b> ls ~/skills</p>
+      <div class="skill-groups">
+        <div class="skill-group">
+          <h3>ml-pipelines/</h3>
+          <p class="sg-desc">Curate datasets, fine-tune XLM-RoBERTa-family models, quantize to INT8 ONNX.</p>
+          <ul class="chips">
+            <li>Python</li><li>PyTorch</li><li>Hugging Face Transformers</li><li>scikit-learn</li><li>pandas</li><li>INT8 quantization</li><li>Google Colab</li>
+          </ul>
+        </div>
+        <div class="skill-group">
+          <h3>on-device-mobile/</h3>
+          <p class="sg-desc">Ship models to phones: Flutter UIs, ONNX Runtime inference, local storage.</p>
+          <ul class="chips">
+            <li>Flutter</li><li>Dart</li><li>ONNX Runtime</li><li>SQLite</li><li>Material 3</li><li>Android</li><li>pure-Dart tokenizers</li>
+          </ul>
+        </div>
+        <div class="skill-group">
+          <h3>agent-tooling/</h3>
+          <p class="sg-desc">Local-first memory and retrieval for AI agents, with verifiable provenance.</p>
+          <ul class="chips">
+            <li>SQLite FTS5</li><li>RRF hybrid retrieval</li><li>bge-small ONNX embeddings</li><li>fastembed</li><li>plugin systems</li><li>provenance auditing</li><li>Ollama</li>
+          </ul>
+        </div>
+        <div class="skill-group">
+          <h3>infrastructure/</h3>
+          <p class="sg-desc">Production Linux servers and the free-tier pipeline behind every project.</p>
+          <ul class="chips">
+            <li>Ubuntu Server</li><li>LAMP</li><li>Apache</li><li>MySQL</li><li>DNS</li><li>LXQt</li><li>Docker</li><li>Git</li><li>Bash</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="journey" class="section">
+    <div class="container">
+      <h2>Journey</h2>
+      <ol class="timeline">
+        <li class="tl-item">
+          <div class="tl-node" aria-hidden="true"></div>
+          <div class="tl-when">2025</div>
+          <div class="tl-body">
+            <h3>CPSU production server</h3>
+            <p>Designed and deployed a full production Linux server for Central Philippines State University &mdash; LAMP stack, internal DNS, LXQt desktop. Remote FTP access let 5+ teaching staff update content without visiting the server. Awarded Best in On-the-Job Training.</p>
+          </div>
+        </li>
+        <li class="tl-item">
+          <div class="tl-node" aria-hidden="true"></div>
+          <div class="tl-when">2026 &middot; may</div>
+          <div class="tl-body">
+            <h3>HiliSenti v1 released</h3>
+            <p>The first multi-domain sentiment dataset for Hiligaynon went public: 23,337 sentences with a permanent DOI. Within 48 hours it drew 40+ downloads, 14,600+ Reddit views, 141 upvotes, and unsolicited commercial interest.</p>
+          </div>
+        </li>
+        <li class="tl-item">
+          <div class="tl-node" aria-hidden="true"></div>
+          <div class="tl-when">2026 &middot; jul</div>
+          <div class="tl-body">
+            <h3>TagaSenti scales the pipeline</h3>
+            <p>Applied the validated HiliSenti methodology to Tagalog: 35,686 sentences with targeted adversarial augmentation across eight real failure categories. The entire pipeline ran in six days on free Colab.</p>
+          </div>
+        </li>
+        <li class="tl-item">
+          <div class="tl-node" aria-hidden="true"></div>
+          <div class="tl-when">2026 &middot; aug</div>
+          <div class="tl-body">
+            <h3>FiliSenti ships</h3>
+            <p>The unified Tagalog-Hiligaynon model reached 0.8915 macro F1, was quantized to INT8 ONNX, and shipped inside a Flutter app that runs fully offline. Getting there meant porting SentencePiece to pure Dart.</p>
+          </div>
+        </li>
+        <li class="tl-item">
+          <div class="tl-node" aria-hidden="true"></div>
+          <div class="tl-when">2026 &middot; aug &middot; now</div>
+          <div class="tl-body">
+            <h3>HoardCore opens up</h3>
+            <p>The agent research toolkit went public: a local SQLite vault with hybrid retrieval and machine-verified [V]/[E]/[H] provenance. Stress-tested on frontier CS problems, with every proof committed in-repo.</p>
+          </div>
+        </li>
+        <li class="tl-item">
+          <div class="tl-node" aria-hidden="true"></div>
+          <div class="tl-when">next</div>
+          <div class="tl-body">
+            <h3>arXiv paper in preparation</h3>
+            <p>Formal write-up of the HiliSenti work underway, alongside the long game: open infrastructure for Filipino NLP that compounds into citable, grantable assets.</p>
+          </div>
+        </li>
+      </ol>
+      <div class="focus-callout">
+        <div class="eyebrow">$ cat ~/current_focus.txt</div>
+        <p>Building the default open-source infrastructure for Filipino NLP &mdash; datasets, edge models, benchmarks, and agent tooling that compound into citable, grantable assets.</p>
       </div>
     </div>
   </section>
@@ -219,14 +348,23 @@
         <a class="btn" href="https://github.com/jjjardev" target="_blank" rel="noopener noreferrer">GitHub</a>
         <a class="btn" href="https://huggingface.co/jjjardev" target="_blank" rel="noopener noreferrer">Hugging Face</a>
         <a class="btn" href="https://linkedin.com/in/jessie-james-jarder-2661b83b7" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a class="btn" href="https://bsky.app/profile/jjjardev" target="_blank" rel="noopener noreferrer">Bluesky</a>
       </div>
       <button class="email" type="button" id="email" data-addr="jj.jarder.dev@gmail.com">jj.jarder.dev@gmail.com</button>
     </div>
   </section>
 </main>
 
+<footer class="foot">
+  <div class="container foot-in">
+    <span>$ echo "built by hand"</span>
+    <span>vanilla html/css/js &middot; zero dependencies &middot; no trackers</span>
+    <a href="https://github.com/jjjardev/github_page_portfolio" target="_blank" rel="noopener noreferrer">view source</a>
+  </div>
+</footer>
+
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Person","name":"Jessie James T. Jarder","jobTitle":"NLP Engineer","url":"https://jjjardev.github.io/github_page_portfolio/","email":"mailto:jj.jarder.dev@gmail.com","address":{"@type":"PostalAddress","addressRegion":"Negros Occidental","addressCountry":"PH"},"knowsAbout":["low-resource NLP","on-device AI","mobile ML","sentiment analysis","retrieval-augmented generation","agent tooling"],"sameAs":["https://github.com/jjjardev","https://huggingface.co/jjjardev","https://linkedin.com/in/jessie-james-jarder-2661b83b7","https://bsky.app/profile/jjjardev"]}
+{"@context":"https://schema.org","@graph":[{"@type":"Person","@id":"https://jjjardev.github.io/github_page_portfolio/#person","name":"Jessie James T. Jarder","jobTitle":"NLP Engineer","url":"https://jjjardev.github.io/github_page_portfolio/","email":"mailto:jj.jarder.dev@gmail.com","address":{"@type":"PostalAddress","addressRegion":"Negros Occidental","addressCountry":"PH"},"knowsAbout":["low-resource NLP","on-device AI","mobile ML","sentiment analysis","retrieval-augmented generation","agent tooling"],"sameAs":["https://github.com/jjjardev","https://huggingface.co/jjjardev","https://linkedin.com/in/jessie-james-jarder-2661b83b7","https://bsky.app/profile/jjjardev"]},{"@type":"WebSite","name":"Jessie James T. Jarder - Portfolio","url":"https://jjjardev.github.io/github_page_portfolio/","about":{"@id":"https://jjjardev.github.io/github_page_portfolio/#person"}}]}
 </script>
 
 <script src="script.js"></script>
