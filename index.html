@@ -4,11 +4,11 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Jessie James T. Jarder &middot; ML Builder</title>
-<meta name="description" content="Jessie James T. Jarder, ML Builder. Low-resource Philippine language NLP, on-device AI, mobile ML. Projects: FiliSenti, HiliSenti, TagaSenti, TalaKo.">
+<meta name="description" content="Jessie James T. Jarder, ML Builder. Low-resource Philippine language NLP, on-device AI, agent tooling. Projects: FiliSenti, HoardCore, HiliSenti, TagaSenti, TalaKo.">
 <link rel="canonical" href="https://jjjardev.github.io/github_page_portfolio/">
 <link rel="icon" href='data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><rect width="32" height="32" fill="%238b5cf6"/><text x="16" y="23" font-family="monospace" font-size="19" font-weight="700" fill="%23000000" text-anchor="middle">J</text></svg>'>
 <meta property="og:title" content="Jessie James T. Jarder &middot; ML Builder">
-<meta property="og:description" content="ML Builder working on low-resource Philippine language NLP and on-device AI. FiliSenti, HiliSenti, TagaSenti, TalaKo.">
+<meta property="og:description" content="ML Builder working on low-resource Philippine language NLP, on-device AI, and agent tooling. FiliSenti, HoardCore, HiliSenti, TagaSenti, TalaKo.">
 <meta property="og:type" content="profile">
 <meta property="og:url" content="https://jjjardev.github.io/github_page_portfolio/">
 <meta property="og:image" content="https://cdn.jsdelivr.net/gh/jjjardev/github_page_portfolio@main/logo.png">
@@ -35,9 +35,16 @@
     <div class="stat-label">FiliSenti</div>
     <div class="stats">
       <span class="stat">59,023 sentences</span>
+      <span class="stat">0.8915 macro F1</span>
       <span class="stat">355M params</span>
       <span class="stat">INT8 ONNX</span>
       <span class="stat">on-device, no cloud</span>
+    </div>
+    <div class="stat-label">HoardCore</div>
+    <div class="stats">
+      <span class="stat">agent research toolkit</span>
+      <span class="stat">hybrid FTS5 + vector RRF</span>
+      <span class="stat">machine-verified citations</span>
     </div>
   </div>
 </header>
@@ -69,6 +76,7 @@
             <dl class="meta">
               <div><dt>task</dt><dd>sentiment analysis</dd></div>
               <div><dt>languages</dt><dd>Tagalog, Hiligaynon</dd></div>
+              <div><dt>test F1-macro</dt><dd>0.8915 (Hiligaynon 0.917 &middot; Tagalog 0.881)</dd></div>
               <div><dt>base model</dt><dd>XLM-RoBERTa-large</dd></div>
               <div><dt>size</dt><dd>537 MB INT8 ONNX</dd></div>
               <div><dt>runtime</dt><dd>Flutter + ONNX Runtime</dd></div>
@@ -81,6 +89,38 @@
             <figure class="shot"><img src="https://cdn.jsdelivr.net/gh/jjjardev/github_page_portfolio@main/shot1.jpg" loading="lazy" alt="FiliSenti app sentiment analysis screen"></figure>
             <figure class="shot"><img src="https://cdn.jsdelivr.net/gh/jjjardev/github_page_portfolio@main/shot2.jpg" loading="lazy" alt="FiliSenti app sentiment analysis screen"></figure>
             </div>
+            <p class="shots-cap">app ui preview</p>
+          </div>
+        </div>
+      </article>
+
+      <article class="modelcard">
+        <div class="mc-head">
+          <span class="mc-id">jjjardev/HoardCore</span>
+          <div class="mc-tags"><span>agents</span><span>rag</span><span>local-first</span></div>
+        </div>
+        <div class="mc-body solo">
+          <div class="mc-main">
+            <div class="kicker">Agent Toolkit</div>
+            <h3>HoardCore</h3>
+            <p>A research toolkit that gives AI agents a memory they can prove. It turns the web into a permanent, local SQLite vault an agent can hunt with, recall from, and cite &mdash; with DuckDuckGo discovery, Cloudflare-aware fetching, and hybrid retrieval that fuses SQLite FTS5 keyword search with dense ONNX vector embeddings through Reciprocal Rank Fusion.</p>
+            <ul>
+              <li>Bounded DISCOVER &rarr; INGEST &rarr; RECALL &rarr; EMIT research loop.</li>
+              <li>[V]/[E]/[H] provenance tags machine-verified by CLI audit, not prompt-enforced.</li>
+              <li>Single-file Python core. Local-first. No API keys, no cloud.</li>
+              <li>Stress-tested on frontier CS problems, with reproducible proofs committed in-repo.</li>
+            </ul>
+            <p class="why"><span class="why-label">decision</span>Ran the embedding model through ONNX Runtime instead of PyTorch so semantic retrieval runs on any CPU, no GPU required.</p>
+            <div class="links">
+              <a class="btn" href="https://github.com/jjjardev/HoardCore" target="_blank" rel="noopener noreferrer">GitHub Repository</a>
+            </div>
+            <dl class="meta">
+              <div><dt>task</dt><dd>agent memory &amp; deep research</dd></div>
+              <div><dt>storage</dt><dd>versioned SQLite vault, content-addressed dedup</dd></div>
+              <div><dt>retrieval</dt><dd>FTS5 + bge-small ONNX vectors, RRF fusion</dd></div>
+              <div><dt>provenance</dt><dd>machine-verifiable [V]/[E]/[H]</dd></div>
+              <div><dt>license</dt><dd>MIT</dd></div>
+            </dl>
           </div>
         </div>
       </article>
@@ -93,7 +133,11 @@
           <p class="why"><span class="why-label">decision</span>Published the dataset before the model so anyone can reproduce the benchmark.</p>
           <div class="meta-row">
             <span class="metric">0.934 F1</span>
-            <a href="https://huggingface.co/datasets/jjjardev/hilisenti-v1" target="_blank" rel="noopener noreferrer">view dataset &rarr;</a>
+            <span>
+              <a href="https://huggingface.co/datasets/jjjardev/hilisenti-v1" target="_blank" rel="noopener noreferrer">view dataset &rarr;</a>
+              &middot;
+              <a href="https://doi.org/10.57967/hf/8737" target="_blank" rel="noopener noreferrer">DOI &rarr;</a>
+            </span>
           </div>
         </article>
 
@@ -123,7 +167,31 @@
             </ul>
             <div class="meta-row">
               <span class="metric">offline-first</span>
-              <a href="https://github.com/jjjardev/talako" target="_blank" rel="noopener noreferrer">view repository &rarr;</a>
+              <span>
+                <a href="https://github.com/jjjardev/talako/releases" target="_blank" rel="noopener noreferrer">download APK &rarr;</a>
+                &middot;
+                <a href="https://github.com/jjjardev/talako" target="_blank" rel="noopener noreferrer">view repository &rarr;</a>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card card-full">
+          <div class="desc">
+            <div class="tag">Case Study</div>
+            <h3>Edge LLM Orchestration</h3>
+            <p>LLM orchestration under hard constraints: Intel i3-1305U, 1.5 GB free RAM, no GPU, no cloud, sub-2B models via Ollama. An applied case study of the Iterative Validation neuro-symbolic pattern with an empirical v0&rarr;v3 failure taxonomy.</p>
+            <p class="why"><span class="why-label">decision</span>Python computes every fact; the local LLM only reformats them into prose. Per-slot scope-locked validators check each output value against ground-truth vocabularies, so hallucinated values are structurally impossible.</p>
+          </div>
+          <div class="side">
+            <ul>
+              <li>Air-gapped CPU inference at 5&ndash;10 tok/s</li>
+              <li>Per-slot scope-locked output validation</li>
+              <li>Documented v0&rarr;v3 failure taxonomy</li>
+            </ul>
+            <div class="meta-row">
+              <span class="metric">no GPU, no cloud</span>
+              <a href="https://github.com/jjjardev/edge-llm-orchestration" target="_blank" rel="noopener noreferrer">view repository &rarr;</a>
             </div>
           </div>
         </article>
@@ -137,7 +205,8 @@
       <div class="skills-copy">
         <p><strong>End-to-end ML pipelines.</strong> I curate datasets, fine-tune XLM-RoBERTa-family models with PyTorch and Hugging Face Transformers, and quantize them to INT8 ONNX.</p>
         <p><strong>On-device mobile.</strong> I build with Flutter and Dart, run inference through ONNX Runtime, and store data in SQLite.</p>
-        <p><strong>Infrastructure.</strong> I run Linux (Ubuntu Server) with Apache, MySQL, and DNS, and I do the whole pipeline on Google Colab.</p>
+        <p><strong>Agent tooling &amp; retrieval.</strong> I build local-first infrastructure for AI agents: SQLite FTS5 hybrid search, ONNX-quantized embedding models, plugin systems, and research loops whose citations are machine-verified.</p>
+        <p><strong>Infrastructure.</strong> I deployed a production Ubuntu Server for my university &mdash; Apache, MySQL, internal DNS, and student records integration. My whole ML pipeline runs on Google Colab.</p>
       </div>
     </div>
   </section>
@@ -157,7 +226,7 @@
 </main>
 
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Person","name":"Jessie James T. Jarder","jobTitle":"NLP/ML Researcher","url":"https://jjjardev.github.io/github_page_portfolio/","email":"mailto:jj.jarder.dev@gmail.com","address":{"@type":"PostalAddress","addressRegion":"Negros Occidental","addressCountry":"PH"},"knowsAbout":["low-resource NLP","on-device AI","mobile ML","sentiment analysis"],"sameAs":["https://github.com/jjjardev","https://huggingface.co/jjjardev","https://linkedin.com/in/jessie-james-jarder-2661b83b7"]}
+{"@context":"https://schema.org","@type":"Person","name":"Jessie James T. Jarder","jobTitle":"NLP Engineer","url":"https://jjjardev.github.io/github_page_portfolio/","email":"mailto:jj.jarder.dev@gmail.com","address":{"@type":"PostalAddress","addressRegion":"Negros Occidental","addressCountry":"PH"},"knowsAbout":["low-resource NLP","on-device AI","mobile ML","sentiment analysis","retrieval-augmented generation","agent tooling"],"sameAs":["https://github.com/jjjardev","https://huggingface.co/jjjardev","https://linkedin.com/in/jessie-james-jarder-2661b83b7","https://bsky.app/profile/jjjardev"]}
 </script>
 
 <script src="script.js"></script>
