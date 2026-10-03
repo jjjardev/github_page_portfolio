@@ -220,6 +220,26 @@
             </div>
           </div>
         </article>
+
+        <article class="card card-full">
+          <div class="desc">
+            <div class="tag">Pipeline</div>
+            <h3>Review Pulso</h3>
+            <p>A self-hosted n8n pipeline that turns a CSV of Filipino business reviews into a one-page A4 sentiment report. A local INT8 ONNX model scores every review, a rules engine derives the insights, and four containers do the work with <strong>zero credentials</strong> &mdash; no API key, no cloud, no per-review cost.</p>
+            <p class="why"><span class="why-label">decision</span>Wrote the error messages as part of the system, not after it. A rejected upload returns HTTP 400 naming the exact problem instead of &ldquo;Error in workflow&rdquo; &mdash; which required routing around n8n&rsquo;s own <code>throw</code>, since a throw is invisible to the Respond node that would have carried the message.</p>
+          </div>
+          <div class="side">
+            <ul>
+              <li>9 &rarr; 11 n8n nodes, error branch included</li>
+              <li>271 test assertions, run in CI on every push</li>
+              <li>2,600-line build journal, ~60 defects recorded</li>
+            </ul>
+            <div class="meta-row">
+              <span class="metric">zero credentials</span>
+              <a href="https://github.com/jjjardev/pulso_n8n" target="_blank" rel="noopener noreferrer">view repository &rarr;</a>
+            </div>
+          </div>
+        </article>
       </div>
 
       <div class="impact-wrap">
@@ -235,6 +255,7 @@
               <tr><td>HiliSenti v1</td><td>dataset</td><td>23,337 sentences</td><td>0.934 F1 &middot; DOI</td></tr>
               <tr><td>TagaSenti</td><td>dataset</td><td>35,686 sentences</td><td>0.849 test F1</td></tr>
               <tr><td>HoardCore</td><td>agent toolkit</td><td>single-file core</td><td>machine-verified [V] claims</td></tr>
+              <tr><td>Review Pulso</td><td>pipeline</td><td>4 containers, 11 nodes</td><td>zero credentials &middot; 271 assertions</td></tr>
               <tr><td>TalaKo</td><td>mobile app</td><td>offline APK</td><td>works with zero connectivity</td></tr>
             </tbody>
           </table>
