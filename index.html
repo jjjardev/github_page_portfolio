@@ -169,10 +169,10 @@
         <article class="card">
           <div class="tag">Dataset</div>
           <h3>TagaSenti</h3>
-          <p>A multi-domain Tagalog sentiment dataset built using the same pipeline validated on HiliSenti. Contains 35,686 sentences across e-commerce, news, and social media. Used targeted adversarial augmentation to improve robustness.</p>
-          <p class="why"><span class="why-label">decision</span>Added adversarial rows for the failure categories the first model actually missed, not generic augmentation.</p>
+            <p>A multi-domain Tagalog sentiment dataset and model built using the same pipeline validated on HiliSenti. Contains 35,686 sentences across e-commerce, news, and social media, with targeted adversarial augmentation for the failure categories the first model actually missed.</p>
+            <p class="why"><span class="why-label">decision</span>Published the dataset-aligned release rather than the highest-scoring one. An earlier checkpoint reached 0.866, but those weights were pruned during training &mdash; shipping the version that reproduces against the public dataset mattered more than 1.8 F1.</p>
           <div class="meta-row">
-            <span class="metric">0.849 F1</span>
+              <span class="metric">0.848 macro F1</span>
             <a href="https://huggingface.co/datasets/jjjardev/tagasenti" target="_blank" rel="noopener noreferrer">view dataset &rarr;</a>
           </div>
         </article>
@@ -253,7 +253,7 @@
             <tbody>
               <tr><td>FiliSenti</td><td>model + app</td><td>59,023 sentences</td><td>0.8915 macro F1</td></tr>
               <tr><td>HiliSenti v1</td><td>dataset</td><td>23,337 sentences</td><td>0.934 F1 &middot; DOI</td></tr>
-              <tr><td>TagaSenti</td><td>dataset</td><td>35,686 sentences</td><td>0.849 test F1</td></tr>
+              <tr><td>TagaSenti</td><td>dataset + model</td><td>35,686 sentences</td><td>0.848 macro F1</td></tr>
               <tr><td>HoardCore</td><td>agent toolkit</td><td>single-file core</td><td>machine-verified [V] claims</td></tr>
               <tr><td>Review Pulso</td><td>pipeline</td><td>4 containers, 11 nodes</td><td>zero credentials &middot; 271 assertions</td></tr>
               <tr><td>TalaKo</td><td>mobile app</td><td>offline APK</td><td>works with zero connectivity</td></tr>
@@ -339,10 +339,18 @@
         </li>
         <li class="tl-item">
           <div class="tl-node" aria-hidden="true"></div>
-          <div class="tl-when">2026 &middot; aug &middot; now</div>
+          <div class="tl-when">2026 &middot; sep</div>
           <div class="tl-body">
             <h3>HoardCore opens up</h3>
             <p>The agent research toolkit went public: a local SQLite vault with hybrid retrieval and machine-verified [V]/[E]/[H] provenance. Stress-tested on frontier CS problems, with every proof committed in-repo.</p>
+          </div>
+        </li>
+        <li class="tl-item">
+          <div class="tl-node" aria-hidden="true"></div>
+          <div class="tl-when">2026 &middot; grad</div>
+          <div class="tl-body">
+            <h3>BSIT, with Best in Programmer</h3>
+            <p>Graduated from Central Philippines State University &mdash; Hinigaran Campus, Negros Occidental. Awarded <strong>Best in Programmer</strong> (1 of 3 among 140 BSIT graduates) and, as sole recipient, <strong>Best in On-the-Job Training</strong> for the production server deployment.</p>
           </div>
         </li>
         <li class="tl-item">
@@ -384,9 +392,7 @@
   </div>
 </footer>
 
-<script type="application/ld+json">
-{"@context":"https://schema.org","@graph":[{"@type":"Person","@id":"https://jjjardev.github.io/github_page_portfolio/#person","name":"Jessie James T. Jarder","jobTitle":"NLP Engineer","url":"https://jjjardev.github.io/github_page_portfolio/","email":"mailto:jj.jarder.dev@gmail.com","address":{"@type":"PostalAddress","addressRegion":"Negros Occidental","addressCountry":"PH"},"knowsAbout":["low-resource NLP","on-device AI","mobile ML","sentiment analysis","retrieval-augmented generation","agent tooling"],"sameAs":["https://github.com/jjjardev","https://huggingface.co/jjjardev","https://linkedin.com/in/jessie-james-jarder-2661b83b7","https://bsky.app/profile/jjjardev"]},{"@type":"WebSite","name":"Jessie James T. Jarder - Portfolio","url":"https://jjjardev.github.io/github_page_portfolio/","about":{"@id":"https://jjjardev.github.io/github_page_portfolio/#person"}}]}
-</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Person","@id":"https://jjjardev.github.io/github_page_portfolio/#person","name":"Jessie James T. Jarder","jobTitle":"NLP Engineer","url":"https://jjjardev.github.io/github_page_portfolio/","email":"mailto:jj.jarder.dev@gmail.com","address":{"@type":"PostalAddress","addressRegion":"Negros Occidental","addressCountry":"PH"},"knowsAbout":["low-resource NLP","on-device AI","mobile ML","sentiment analysis","retrieval-augmented generation","agent tooling"],"sameAs":["https://github.com/jjjardev","https://huggingface.co/jjjardev","https://linkedin.com/in/jessie-james-jarder-2661b83b7","https://bsky.app/profile/jjjardev"],"alumniOf":{"@type":"EducationalOrganization","name":"Central Philippines State University - Hinigaran Campus","department":"Bachelor of Science in Information Technology","address":{"@type":"PostalAddress","addressLocality":"Negros Occidental","addressCountry":"PH"}},"award":["Best in Programmer (1 of 3 among 140 BSIT graduates)","Best in On-the-Job Training (sole recipient)"]},{"@type":"WebSite","name":"Jessie James T. Jarder - Portfolio","url":"https://jjjardev.github.io/github_page_portfolio/","about":{"@id":"https://jjjardev.github.io/github_page_portfolio/#person"}}]}</script>
 
 <script src="script.js"></script>
 </body>
