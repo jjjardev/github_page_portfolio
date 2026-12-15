@@ -12,10 +12,10 @@ var rm=window.matchMedia&&window.matchMedia("(prefers-reduced-motion: reduce)").
     c.textContent=p(d.getHours())+":"+p(d.getMinutes())+":"+p(d.getSeconds());
   }
   tick();
-  setInterval(tick,1000);
+  if(!rm)setInterval(tick,1000);
 })();
 
-/* starfield: depth layers + parallax + shooting stars */
+/* starfield: depth layers */
 (function(){
   var field=document.getElementById("stars");
   if(!field)return;
@@ -43,44 +43,6 @@ var rm=window.matchMedia&&window.matchMedia("(prefers-reduced-motion: reduce)").
     s.style.setProperty("--delay",(-Math.random()*6.5).toFixed(2)+"s");
     layers[i%3].appendChild(s);
   }
-  if(rm)return;
-
-  /* pointer parallax over the three layers */
-  var tx=0,ty=0,cx=0,cy=0;
-  document.addEventListener("pointermove",function(e){
-    tx=e.clientX/window.innerWidth-0.5;
-    ty=e.clientY/window.innerHeight-0.5;
-  },{passive:true});
-  (function loop(){
-    cx+=(tx-cx)*0.06;
-    cy+=(ty-cy)*0.06;
-    for(var k=0;k<layers.length;k++){
-      var dpt=depths[k];
-      layers[k].style.transform="translate3d("+(-cx*20*dpt).toFixed(2)+"px,"+(-cy*14*dpt).toFixed(2)+"px,0)";
-    }
-    requestAnimationFrame(loop);
-  })();
-
-  /* shooting stars */
-  function schedule(){setTimeout(spawnShoot,8000+Math.random()*9000);}
-  function spawnShoot(){
-    if(document.hidden){schedule();return;}
-    var el=document.createElement("div");
-    el.className="shoot";
-    var dx=260+Math.random()*180;
-    var dy=dx*0.42;
-    el.style.left=(5+Math.random()*70)+"vw";
-    el.style.top=(4+Math.random()*36)+"vh";
-    el.style.setProperty("--sdx",dx.toFixed(0)+"px");
-    el.style.setProperty("--sdy",dy.toFixed(0)+"px");
-    el.style.setProperty("--sang",(Math.atan2(dy,dx)*180/Math.PI).toFixed(1)+"deg");
-    el.style.setProperty("--sdur",(0.8+Math.random()*0.5).toFixed(2)+"s");
-    el.addEventListener("animationend",function(){el.remove();});
-    setTimeout(function(){if(el.parentNode)el.remove();},2000);
-    field.appendChild(el);
-    schedule();
-  }
-  schedule();
 })();
 
 /* typewriter tagline */
@@ -88,10 +50,9 @@ var rm=window.matchMedia&&window.matchMedia("(prefers-reduced-motion: reduce)").
   var el=document.getElementById("typed");
   if(!el||rm)return;
   var phrases=[
-    "ML Builder \u00b7 On-Device AI \u00b7 Low-Resource NLP",
-    "data \u2192 model \u2192 INT8 \u2192 shipped app. end to end.",
-    "on-device inference. no cloud required.",
-    "agent tooling with citations you can prove."
+    "Filipino NLP · on-device AI · agent tooling",
+    "curated data → fine-tuned model → INT8 → phone app.",
+    "frozen spec → build → verified on a real device."
   ];
   var pi=0,ci=phrases[0].length,del=true;
   setTimeout(function step(){
@@ -243,10 +204,11 @@ var rm=window.matchMedia&&window.matchMedia("(prefers-reduced-motion: reduce)").
     document.body.removeChild(t);
   };
   e.addEventListener("click",function(){
+    var origLabel=e.textContent;
     var done=function(){
       e.classList.add("copied");
       e.textContent="copied to clipboard";
-      setTimeout(function(){e.classList.remove("copied");e.textContent=addr;},1400);
+      setTimeout(function(){e.classList.remove("copied");e.textContent=origLabel;},1400);
     };
     if(navigator.clipboard&&navigator.clipboard.writeText){
       navigator.clipboard.writeText(addr).then(done,function(){legacyCopy();done();});

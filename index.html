@@ -4,12 +4,12 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Jessie James T. Jarder &middot; ML Builder</title>
-<meta name="description" content="Jessie James T. Jarder, ML Builder. Low-resource Philippine language NLP, on-device AI, agent tooling. Projects: FiliSenti, HoardCore, HiliSenti, TagaSenti, TalaKo.">
+<meta name="description" content="Jessie James T. Jarder, ML Builder in Negros Occidental. Filipino NLP datasets and on-device models, Monofile, HoardCore, and the spec-driven method behind them.">
 <link rel="canonical" href="https://jjjardev.github.io/github_page_portfolio/">
 <link rel="icon" href='data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><rect width="32" height="32" fill="%238b5cf6"/><text x="16" y="23" font-family="monospace" font-size="19" font-weight="700" fill="%23000000" text-anchor="middle">J</text></svg>'>
 <meta name="theme-color" content="#000000">
 <meta property="og:title" content="Jessie James T. Jarder &middot; ML Builder">
-<meta property="og:description" content="ML Builder working on low-resource Philippine language NLP, on-device AI, and agent tooling. FiliSenti, HoardCore, HiliSenti, TagaSenti, TalaKo.">
+<meta property="og:description" content="Filipino NLP datasets and on-device models, Monofile, HoardCore, and the frozen-spec method behind them.">
 <meta property="og:type" content="profile">
 <meta property="og:url" content="https://jjjardev.github.io/github_page_portfolio/">
 <meta property="og:image" content="https://jjjardev.github.io/github_page_portfolio/og.png">
@@ -18,12 +18,12 @@
 <meta property="og:image:alt" content="Terminal-style banner: Jessie James T. Jarder, ML Builder - On-Device AI - Low-Resource NLP">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Jessie James T. Jarder &middot; ML Builder">
-<meta name="twitter:description" content="Low-resource Philippine language NLP, on-device AI, agent tooling. FiliSenti, HoardCore, HiliSenti, TagaSenti, TalaKo.">
+<meta name="twitter:description" content="Filipino NLP datasets and on-device models, Monofile, HoardCore, and the frozen-spec method behind them.">
 <meta name="twitter:image" content="https://jjjardev.github.io/github_page_portfolio/og.png">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<a class="skip" href="#projects">skip to content</a>
+<a class="skip" href="#content">skip to content</a>
 <div id="stars" aria-hidden="true"></div>
 
 <div class="termbar" id="top">
@@ -51,30 +51,27 @@
     <div class="eyebrow">$ whoami</div>
     <h1>Jessie James T. Jarder</h1>
     <div class="tagline">
-      <span class="sr-only">ML Builder &middot; On-Device AI &middot; Low-Resource NLP</span>
-      <span id="typed" aria-hidden="true">ML Builder &middot; On-Device AI &middot; Low-Resource NLP</span><span class="cursor" aria-hidden="true"></span>
+      <span class="sr-only">Filipino NLP &middot; on-device AI &middot; agent tooling</span>
+      <span id="typed" aria-hidden="true">Filipino NLP &middot; on-device AI &middot; agent tooling</span><span class="cursor" aria-hidden="true"></span>
     </div>
-    <p>I build language technology for low-resource Philippine languages.</p>
-    <p>I take projects end to end, from data to shipped app.</p>
-    <p>I'm based in Negros Occidental, Philippines.</p>
-    <div class="stat-label">FiliSenti</div>
+    <p>I build Filipino sentiment datasets and models that run on a phone after the model file is placed.</p>
+    <p>I curated HiliSenti and TagaSenti, fine-tuned XLM-RoBERTa-large, quantized it to INT8 ONNX, and shipped it in Flutter.</p>
+    <p class="creds">BSIT, Central Philippines State University &mdash; Hinigaran &middot; Best in Programmer (1 of 3 among 140) &middot; Best in On-the-Job Training (sole recipient), Negros Occidental, Philippines.</p>
     <div class="stats">
-      <span class="stat">59,023 sentences</span>
-      <span class="stat">0.8915 macro F1</span>
-      <span class="stat">355M params</span>
-      <span class="stat">INT8 ONNX</span>
-      <span class="stat">on-device, no cloud</span>
+      <span class="stat">56,781 training sentences</span>
+      <span class="stat">0.8915 test macro-F1</span>
+      <span class="stat">537 MB INT8 ONNX, sideloaded</span>
+      <span class="stat">2 DOI datasets (8737 &middot; 9620)</span>
     </div>
-    <div class="stat-label">HoardCore</div>
-    <div class="stats">
-      <span class="stat">agent research toolkit</span>
-      <span class="stat">hybrid FTS5 + vector RRF</span>
-      <span class="stat">machine-verified citations</span>
+    <div class="links" style="margin-top:26px">
+      <a class="btn" href="mailto:jj.jarder.dev@gmail.com">Email</a>
+      <a class="btn" href="https://github.com/jjjardev" target="_blank" rel="noopener noreferrer">GitHub</a>
+      <a class="btn" href="https://huggingface.co/jjjardev" target="_blank" rel="noopener noreferrer">Hugging Face</a>
     </div>
   </div>
 </header>
 
-<main>
+<main id="content">
   <section id="projects" class="section">
     <div class="container">
       <h2>Projects</h2>
@@ -86,180 +83,174 @@
         </div>
         <div class="mc-body">
           <div class="mc-main">
-            <div class="kicker">Featured</div>
+            <div class="kicker">Featured &middot; Filipino NLP suite</div>
             <h3>FiliSenti</h3>
-            <p>I built a sentiment analysis model for Tagalog and Hiligaynon. I curated the dataset, fine-tuned XLM-RoBERTa-large, quantized it to INT8 ONNX, and deployed it as a Flutter Android app. It runs entirely on-device with no internet connection.</p>
+            <p>One sentiment model for Tagalog and Hiligaynon, trained on the two datasets below. Inference runs on the phone; nothing leaves it.</p>
             <ul>
-              <li>Runs entirely on-device. No internet. No cloud.</li>
-              <li>Ported SentencePiece tokenizer to pure Dart for Flutter compatibility.</li>
+              <li>Runs on-device after the model is sideloaded. No internet at inference.</li>
+              <li>Tokenizer ported to pure-Dart Unigram SentencePiece (Viterbi): the Dart package did not fit XLM-RoBERTa&rsquo;s format.</li>
             </ul>
-            <p class="why"><span class="why-label">decision</span>Chose INT8 ONNX with ONNX Runtime so the model ships as a single file and runs on a mid-range phone with no server.</p>
+            <p class="why"><span class="why-label">decision</span>Chose a sideloaded single-file INT8 ONNX over bundling it in the APK: at this size it exceeds the 150 MB Play limit, and ONNX Runtime runs it with no server.</p>
             <div class="links">
-              <a class="btn" href="https://huggingface.co/jjjardev/filisenti" target="_blank" rel="noopener noreferrer">Hugging Face Model</a>
-              <a class="btn" href="https://github.com/jjjardev/filisenti" target="_blank" rel="noopener noreferrer">GitHub Repository</a>
+              <a class="btn" href="https://huggingface.co/jjjardev/filisenti" target="_blank" rel="noopener noreferrer">Hugging Face model</a>
+              <a class="btn" href="https://github.com/jjjardev/filisenti" target="_blank" rel="noopener noreferrer">GitHub repository</a>
             </div>
             <dl class="meta">
               <div><dt>task</dt><dd>sentiment analysis</dd></div>
-              <div><dt>languages</dt><dd>Tagalog, Hiligaynon</dd></div>
+              <div><dt>training data</dt><dd>56,781 sentences (35,686 Tagalog + 21,095 Hiligaynon train/val)</dd></div>
               <div><dt>test F1-macro</dt><dd>0.8915 (Hiligaynon 0.917 &middot; Tagalog 0.881)</dd></div>
-              <div><dt>base model</dt><dd>XLM-RoBERTa-large</dd></div>
-              <div><dt>size</dt><dd>537 MB INT8 ONNX</dd></div>
-              <div><dt>runtime</dt><dd>Flutter + ONNX Runtime</dd></div>
-              <div><dt>inference</dt><dd>on-device, no cloud</dd></div>
+              <div><dt>base model</dt><dd>XLM-RoBERTa-large, 355M params</dd></div>
+              <div><dt>model file</dt><dd>537 MB INT8 ONNX, sideloaded separately from the 80 MB APK</dd></div>
+              <div><dt>licence</dt><dd>code Apache-2.0 &middot; weights CC BY-NC-SA 4.0</dd></div>
             </dl>
           </div>
           <div class="mc-side">
-            <img src="https://cdn.jsdelivr.net/gh/jjjardev/github_page_portfolio@main/logo.png" loading="lazy" decoding="async" width="512" height="512" alt="FiliSenti logo" class="logo-img">
+            <img src="logo.png" loading="lazy" decoding="async" width="512" height="512" alt="FiliSenti logo" class="logo-img">
             <div class="mc-shots">
-            <figure class="shot"><img src="https://cdn.jsdelivr.net/gh/jjjardev/github_page_portfolio@main/shot1.jpg" loading="lazy" decoding="async" width="500" height="1139" alt="FiliSenti app sentiment analysis screen"></figure>
-            <figure class="shot"><img src="https://cdn.jsdelivr.net/gh/jjjardev/github_page_portfolio@main/shot2.jpg" loading="lazy" decoding="async" width="500" height="1139" alt="FiliSenti app sentiment analysis screen"></figure>
+            <figure class="shot"><img src="shot1.jpg" loading="lazy" decoding="async" width="500" height="1139" alt="FiliSenti app input screen, pasted Hiligaynon and Tagalog text"></figure>
+            <figure class="shot"><img src="shot2.jpg" loading="lazy" decoding="async" width="500" height="1139" alt="FiliSenti results screen with per-sentence sentiment highlights"></figure>
             </div>
             <p class="shots-cap">app ui preview</p>
           </div>
         </div>
       </article>
 
-      <article class="modelcard">
-        <div class="mc-head">
-          <span class="mc-id">jjjardev/HoardCore</span>
-          <div class="mc-tags"><span>agents</span><span>rag</span><span>local-first</span></div>
-        </div>
-        <div class="mc-body solo">
-          <div class="mc-main">
-            <div class="kicker">Agent Toolkit</div>
-            <h3>HoardCore</h3>
-            <p>A research toolkit that gives AI agents a memory they can prove. It turns the web into a permanent, local SQLite vault an agent can hunt with, recall from, and cite &mdash; with DuckDuckGo discovery, Cloudflare-aware fetching, and hybrid retrieval that fuses SQLite FTS5 keyword search with dense ONNX vector embeddings through Reciprocal Rank Fusion.</p>
-            <ul>
-              <li>Bounded DISCOVER &rarr; INGEST &rarr; RECALL &rarr; EMIT research loop.</li>
-              <li>[V]/[E]/[H] provenance tags machine-verified by CLI audit, not prompt-enforced.</li>
-              <li>Single-file Python core. Local-first. No API keys, no cloud.</li>
-              <li>Stress-tested on frontier CS problems, with reproducible proofs committed in-repo.</li>
-            </ul>
-            <p class="why"><span class="why-label">decision</span>Ran the embedding model through ONNX Runtime instead of PyTorch so semantic retrieval runs on any CPU, no GPU required.</p>
-            <div class="links">
-              <a class="btn" href="https://github.com/jjjardev/HoardCore" target="_blank" rel="noopener noreferrer">GitHub Repository</a>
-            </div>
-            <dl class="meta">
-              <div><dt>task</dt><dd>agent memory &amp; deep research</dd></div>
-              <div><dt>storage</dt><dd>versioned SQLite vault, content-addressed dedup</dd></div>
-              <div><dt>retrieval</dt><dd>FTS5 + bge-small ONNX vectors, RRF fusion</dd></div>
-              <div><dt>provenance</dt><dd>machine-verifiable [V]/[E]/[H]</dd></div>
-              <div><dt>license</dt><dd>MIT</dd></div>
-            </dl>
-          </div>
-        </div>
-      </article>
-
       <div class="projects">
         <article class="card">
-          <div class="tag">Dataset</div>
+          <div class="tag">Dataset &middot; suite input 01</div>
           <h3>HiliSenti v1</h3>
-          <p>The first multi-domain sentiment dataset for Hiligaynon, a Philippine language spoken by over 10 million people. Contains 23,337 sentences across news, social media, translations, and synthetic edge cases.</p>
-          <p class="why"><span class="why-label">decision</span>Published the dataset before the model so anyone can reproduce the benchmark.</p>
+          <p>The first large-scale multi-domain sentiment dataset for Hiligaynon, a language spoken by over 10 million people. 23,337 sentences with natural Tagalog/English code-switching, hybrid human&ndash;AI annotation. The 93.5% baseline is first reported &mdash; there was nothing to beat yet.</p>
           <div class="meta-row">
-            <span class="metric">0.934 F1</span>
+            <span class="metric">93.5% accuracy</span>
             <span>
               <a href="https://huggingface.co/datasets/jjjardev/hilisenti-v1" target="_blank" rel="noopener noreferrer">view dataset &rarr;</a>
               &middot;
-              <a href="https://doi.org/10.57967/hf/8737" target="_blank" rel="noopener noreferrer">DOI &rarr;</a>
+              <a href="https://doi.org/10.57967/hf/8737" target="_blank" rel="noopener noreferrer">DOI 10.57967/hf/8737 &rarr;</a>
+              &middot;
+              <a href="https://doi.org/10.57967/hf/9302" target="_blank" rel="noopener noreferrer">model DOI &rarr;</a>
             </span>
           </div>
         </article>
 
         <article class="card">
-          <div class="tag">Dataset</div>
+          <div class="tag">Dataset + model &middot; suite input 02</div>
           <h3>TagaSenti</h3>
-            <p>A multi-domain Tagalog sentiment dataset and model built using the same pipeline validated on HiliSenti. Contains 35,686 sentences across e-commerce, news, and social media, with targeted adversarial augmentation for the failure categories the first model actually missed.</p>
-            <p class="why"><span class="why-label">decision</span>Published the dataset-aligned release rather than the highest-scoring one. An earlier checkpoint reached 0.866, but those weights were pruned during training &mdash; shipping the version that reproduces against the public dataset mattered more than 1.8 F1.</p>
+            <p>The same recipe on Tagalog and Taglish: 35,686 rows (v6), including ~10k targeted adversarial rows over four generations for sarcasm, negation and idiom. Zero-shot on Hiligaynon: 0.586.</p>
+            <p class="why"><span class="why-label">decision</span>Shipped the dataset-aligned v6 (0.848) over the higher v4 (0.866): its weights were pruned during training and never published. Reproducible beat 1.8 points.</p>
           <div class="meta-row">
-              <span class="metric">0.848 macro F1</span>
-            <a href="https://huggingface.co/datasets/jjjardev/tagasenti" target="_blank" rel="noopener noreferrer">view dataset &rarr;</a>
+              <span class="metric">0.848 test macro-F1 (v6)</span>
+            <span>
+              <a href="https://huggingface.co/datasets/jjjardev/tagasenti" target="_blank" rel="noopener noreferrer">view dataset &rarr;</a>
+              &middot;
+              <a href="https://doi.org/10.57967/hf/9620" target="_blank" rel="noopener noreferrer">DOI 10.57967/hf/9620 &rarr;</a>
+              &middot;
+              <a href="https://huggingface.co/jjjardev/tagasenti_model" target="_blank" rel="noopener noreferrer">model &rarr;</a>
+            </span>
           </div>
         </article>
+      </div>
 
+      <div class="proof-strip">
+        <div class="stat-label">benchmark &mdash; 13 models, 6 scoring sets</div>
+        <p>Three-class means: FiliSenti 0.7572, HiliSenti model 0.7024, TagaSenti model 0.6873; best outsider 0.6206. Caveat, stated in the repo: the TagaSenti and Hiligaynon sets are in my training data and the FiliSenti&ndash;TagaSenti overlap was not row-checked; without TagaSenti the mean is 0.7221 vs 0.7138. Binary neutral-free scores are a different metric and are not ranked against these. <a href="https://github.com/jjjardev/filisenti-benchmark" target="_blank" rel="noopener noreferrer">Read the run (CSV + notebook) &rarr;</a></p>
+        <p>Downstream: <a href="https://github.com/jjjardev/pulso_n8n" target="_blank" rel="noopener noreferrer">Review Pulso</a> runs the TagaSenti INT8 model in a self-hosted n8n pipeline &mdash; Filipino review CSV in, one-page A4 PDF out, no API keys.</p>
+      </div>
+
+      <article class="modelcard">
+        <div class="mc-head">
+          <span class="mc-id">jjjardev/Monofile</span>
+          <div class="mc-tags"><span>android</span><span>offline</span><span>single-file</span></div>
+        </div>
+        <div class="mc-body">
+          <div class="mc-main">
+            <h3>Monofile</h3>
+            <p>An Android app that runs single-file apps written by any AI &mdash; <code>.html</code>, <code>.py</code>, or one hybrid file &mdash; completely offline, each with its own private SQLite database. Share or paste a file in, approve what it asks for, and it runs. No account, no telemetry, no servers. Built under <a href="https://github.com/jjjardev/the-artifact-method" target="_blank" rel="noopener noreferrer">the method below &rarr;</a></p>
+            <ul>
+              <li>HTML runs in its own WebView sandbox. Python runs in Pyodide 314.0.8, standard library only, no sockets.</li>
+              <li>A file reaches its private database only through a token-checked bridge, parameterized SQL only. Network hosts are declared in its manifest and approved by you before it runs.</li>
+              <li>Upgrades snapshot the database, dry-run migrations on a copy, then apply &mdash; with one-tap rollback.</li>
+            </ul>
+            <p class="why"><span class="why-label">decision</span>I kept downloaded native/dex code out. The runtime is bundled and hash-verified; a shared file stays a file until you approve it. Example apps live in a separate <a href="https://github.com/jjjardev/monofile-apps" target="_blank" rel="noopener noreferrer">depository</a> &mdash; nothing is bundled in the APK.</p>
+            <p class="spec-line">Signed sideloads v1.0.0&ndash;v1.5.0, verified on a TECNO KL6 (Android 14). Not on Play yet: name clearance, closed testing, and one-time Pro billing are still pending.</p>
+            <div class="links">
+              <a class="btn" href="https://github.com/jjjardev/Monofile" target="_blank" rel="noopener noreferrer" aria-label="Monofile on GitHub">GitHub repository</a>
+              <a class="btn" href="https://github.com/jjjardev/Monofile/releases" target="_blank" rel="noopener noreferrer" aria-label="Monofile releases and APK downloads">Download APK</a>
+            </div>
+            <p class="spec-line">Android API 26+ &middot; Flutter + Pyodide &middot; Apache-2.0</p>
+          </div>
+          <div class="mc-side">
+            <img src="monofile-icon.svg" loading="lazy" decoding="async" width="512" height="512" alt="Monofile app icon" class="logo-img">
+            <div class="mc-shots">
+            <figure class="shot"><img src="monofile-library.webp" loading="lazy" decoding="async" width="500" height="1139" alt="Monofile library screen with installed single-file apps, captured on a real device"></figure>
+            <figure class="shot"><img src="monofile-builder.webp" loading="lazy" decoding="async" width="500" height="1139" alt="Monofile Builder prompt kit screen with copy-paste prompts for an external AI"></figure>
+            </div>
+            <p class="shots-cap">library + builder prompts, real device</p>
+          </div>
+        </div>
+      </article>
+
+      <div class="method-strip">
+        <div class="stat-label">the artifact method (tam)</div>
+        <p>You answer forced-choice questions and freeze a spec &mdash; <code>spec.md</code>, <code>decisions.md</code>, <code>open-questions.md</code>. An agent builds between gates; you decide at each gate. Android driver-tested; web driver-level only; iOS untested. Monofile shipped signed v1.0.0 under this method &mdash; author-run case study, no independent metered study yet. Its built-in Stages 0/1 absorbed the earlier artifact-spec skill (archived 2026-12-06). <a href="https://github.com/jjjardev/the-artifact-method" target="_blank" rel="noopener noreferrer">Method &rarr;</a> &middot; <a href="https://github.com/jjjardev/the-artifact-method/blob/main/docs/case-study-monofile.md" target="_blank" rel="noopener noreferrer">Monofile case study &rarr;</a> &middot; <a href="https://www.skills.sh/jjjardev/the-artifact-method" target="_blank" rel="noopener noreferrer">skills.sh &rarr;</a></p>
+      </div>
+
+      <article class="modelcard">
+        <div class="mc-head">
+          <span class="mc-id">jjjardev/HoardCore</span>
+          <div class="mc-tags"><span>agents</span><span>memory</span><span>local-first</span></div>
+        </div>
+        <div class="mc-body solo">
+          <div class="mc-main">
+            <h3>HoardCore</h3>
+            <p>HoardCore is not an agent harness. It hosts no LLM and manages no context. Your agent reads <code>skill.md</code> and calls the CLI: pages and local files go into a SQLite vault, and retrieval fuses FTS5 with dense ONNX vectors by RRF (k=60).</p>
+            <ul>
+              <li>One <code>research</code> command is one DISCOVER &rarr; INGEST &rarr; RECALL &rarr; EMIT pass. <code>skill.md</code> loops it &mdash; 3, 6, or 10 passes.</li>
+              <li>Only <code>[V#N]</code> citations are machine-audited &mdash; verbatim in the cited source. <code>[E]</code> and <code>[H]</code> are labels, not verification.</li>
+              <li>Four plugin groups (parsers, fetchers, providers, chunkers) plus an event bus. If the dense model is unavailable, retrieval falls back to sparse hashing; an FTS fast path can skip the vector scan when keywords fill the results.</li>
+            </ul>
+            <p class="why"><span class="why-label">decision</span>Embeddings run through fastembed on ONNX Runtime (default model BAAI/bge-small-en-v1.5), not PyTorch &mdash; retrieval runs on CPU, no GPU.</p>
+            <div class="links">
+              <a class="btn" href="https://github.com/jjjardev/HoardCore" target="_blank" rel="noopener noreferrer">GitHub repository</a>
+              <a href="https://github.com/jjjardev/HoardCore/blob/main/skill.md" target="_blank" rel="noopener noreferrer">skill.md &mdash; the agent manual &rarr;</a>
+            </div>
+            <dl class="meta">
+              <div><dt>task</dt><dd>research memory for agents (not a harness)</dd></div>
+              <div><dt>storage</dt><dd>append-only versioned SQLite vault; BLAKE2b content-addressed chunks</dd></div>
+              <div><dt>provenance</dt><dd>[V#N] machine-audited &middot; [E]/[H] labelled only</dd></div>
+              <div><dt>licence</dt><dd>MIT &middot; Python 3.11+</dd></div>
+            </dl>
+          </div>
+        </div>
+      </article>
+
+      <div class="projects" style="margin-top:18px">
         <article class="card card-full">
           <div class="desc">
             <div class="tag">Mobile App</div>
             <h3>TalaKo</h3>
-            <p>An offline-first credit tracking app for sari-sari stores. Built with Flutter and SQLite. Designed for store owners to track customer credits and price references without needing an internet connection.</p>
-            <p class="why"><span class="why-label">decision</span>Chose SQLite over a server database because the app is single-device and must work offline.</p>
+            <p>An offline Android app for sari-sari stores, replacing the paper credit notebook. Mine was inconsistent enough to lose track. The packaged APK asks for no <code>INTERNET</code> permission.</p>
+            <p class="why"><span class="why-label">decision</span>Money is integer centavos in on-device SQLite (schema v8), so totals are exact. Backups are plain files you control &mdash; JSON with checksum, or the raw database.</p>
           </div>
           <div class="side">
             <ul>
-              <li>Partial payments</li>
-              <li>Overdue detection</li>
-              <li>Backup and restore</li>
+              <li>Credit Book: partial payments (overpayment rejected), overdue flags at 7+ and 14+ days, Undo after save and payment</li>
+              <li>Shelf is macro only &mdash; no counting, ever. Tap cycles Well Stocked &rarr; Running Low &rarr; Out of Stock; the shopping list builds itself from Low and Out</li>
             </ul>
             <div class="meta-row">
-              <span class="metric">offline-first</span>
+              <span class="metric">v2.17.1 &middot; 84 tests &middot; schema v8</span>
               <span>
-                <a href="https://github.com/jjjardev/talako/releases" target="_blank" rel="noopener noreferrer">download APK &rarr;</a>
+                <a href="https://github.com/jjjardev/talako/releases/tag/v2.17.1" target="_blank" rel="noopener noreferrer">download APK &rarr;</a>
                 &middot;
                 <a href="https://github.com/jjjardev/talako" target="_blank" rel="noopener noreferrer">view repository &rarr;</a>
               </span>
             </div>
           </div>
         </article>
-
-        <article class="card card-full">
-          <div class="desc">
-            <div class="tag">Case Study</div>
-            <h3>Edge LLM Orchestration</h3>
-            <p>LLM orchestration under hard constraints: Intel i3-1305U, 1.5 GB free RAM, no GPU, no cloud, sub-2B models via Ollama. An applied case study of the Iterative Validation neuro-symbolic pattern with an empirical v0&rarr;v3 failure taxonomy.</p>
-            <p class="why"><span class="why-label">decision</span>Python computes every fact; the local LLM only reformats them into prose. Per-slot scope-locked validators check each output value against ground-truth vocabularies, so hallucinated values are structurally impossible.</p>
-          </div>
-          <div class="side">
-            <ul>
-              <li>Air-gapped CPU inference at 5&ndash;10 tok/s</li>
-              <li>Per-slot scope-locked output validation</li>
-              <li>Documented v0&rarr;v3 failure taxonomy</li>
-            </ul>
-            <div class="meta-row">
-              <span class="metric">no GPU, no cloud</span>
-              <a href="https://github.com/jjjardev/edge-llm-orchestration" target="_blank" rel="noopener noreferrer">view repository &rarr;</a>
-            </div>
-          </div>
-        </article>
-
-        <article class="card card-full">
-          <div class="desc">
-            <div class="tag">Pipeline</div>
-            <h3>Review Pulso</h3>
-            <p>A self-hosted n8n pipeline that turns a CSV of Filipino business reviews into a one-page A4 sentiment report. A local INT8 ONNX model scores every review, a rules engine derives the insights, and four containers do the work with <strong>zero credentials</strong> &mdash; no API key, no cloud, no per-review cost.</p>
-            <p class="why"><span class="why-label">decision</span>Wrote the error messages as part of the system, not after it. A rejected upload returns HTTP 400 naming the exact problem instead of &ldquo;Error in workflow&rdquo; &mdash; which required routing around n8n&rsquo;s own <code>throw</code>, since a throw is invisible to the Respond node that would have carried the message.</p>
-          </div>
-          <div class="side">
-            <ul>
-              <li>9 &rarr; 11 n8n nodes, error branch included</li>
-              <li>271 test assertions, run in CI on every push</li>
-              <li>2,600-line build journal, ~60 defects recorded</li>
-            </ul>
-            <div class="meta-row">
-              <span class="metric">zero credentials</span>
-              <a href="https://github.com/jjjardev/pulso_n8n" target="_blank" rel="noopener noreferrer">view repository &rarr;</a>
-            </div>
-          </div>
-        </article>
       </div>
 
-      <div class="impact-wrap">
-        <div class="stat-label">research impact</div>
-        <div class="impact-scroll">
-          <table class="impact">
-            <caption class="sr-only">Research artifacts and their key metrics</caption>
-            <thead>
-              <tr><th scope="col">artifact</th><th scope="col">type</th><th scope="col">scale</th><th scope="col">key metric</th></tr>
-            </thead>
-            <tbody>
-              <tr><td>FiliSenti</td><td>model + app</td><td>59,023 sentences</td><td>0.8915 macro F1</td></tr>
-              <tr><td>HiliSenti v1</td><td>dataset</td><td>23,337 sentences</td><td>0.934 F1 &middot; DOI</td></tr>
-              <tr><td>TagaSenti</td><td>dataset + model</td><td>35,686 sentences</td><td>0.848 macro F1</td></tr>
-              <tr><td>HoardCore</td><td>agent toolkit</td><td>single-file core</td><td>machine-verified [V] claims</td></tr>
-              <tr><td>Review Pulso</td><td>pipeline</td><td>4 containers, 11 nodes</td><td>zero credentials &middot; 271 assertions</td></tr>
-              <tr><td>TalaKo</td><td>mobile app</td><td>offline APK</td><td>works with zero connectivity</td></tr>
-            </tbody>
-          </table>
-        </div>
+      <div class="deploy-note">
+        <div class="stat-label">2025 &middot; cpsu linux server</div>
+        <p>In 2025 I deployed a production Ubuntu Server for Central Philippines State University &mdash; Hinigaran Campus (Apache, PHP, MySQL, internal DNS). I chose LXQt for low resource use and a GUI non-technical staff already knew. Five+ teaching staff update web content by remote FTP; I coordinated deployment of the third-party Transcript of Records system into the admin dashboard. <span class="muted">Production deployment &mdash; no public repository.</span></p>
       </div>
     </div>
   </section>
@@ -270,32 +261,20 @@
       <p class="skills-hint"><b>$</b> ls ~/skills</p>
       <div class="skill-groups">
         <div class="skill-group">
-          <h3>ml-pipelines/</h3>
-          <p class="sg-desc">Curate datasets, fine-tune XLM-RoBERTa-family models, quantize to INT8 ONNX.</p>
-          <ul class="chips">
-            <li>Python</li><li>PyTorch</li><li>Hugging Face Transformers</li><li>scikit-learn</li><li>pandas</li><li>INT8 quantization</li><li>Google Colab</li>
-          </ul>
+          <h3>filipino-nlp/</h3>
+          <p class="sg-desc">Datasets and benchmark above. INT8 ONNX shipped in the FiliSenti app; models trained on free Colab (Tesla T4).</p>
         </div>
         <div class="skill-group">
-          <h3>on-device-mobile/</h3>
-          <p class="sg-desc">Ship models to phones: Flutter UIs, ONNX Runtime inference, local storage.</p>
-          <ul class="chips">
-            <li>Flutter</li><li>Dart</li><li>ONNX Runtime</li><li>SQLite</li><li>Material 3</li><li>Android</li><li>pure-Dart tokenizers</li>
-          </ul>
+          <h3>on-device-android/</h3>
+          <p class="sg-desc">Flutter apps with on-device ONNX inference and a pure-Dart tokenizer. Monofile adds Pyodide workers, per-app WebView sandboxes, and snapshot rollback.</p>
         </div>
         <div class="skill-group">
-          <h3>agent-tooling/</h3>
-          <p class="sg-desc">Local-first memory and retrieval for AI agents, with verifiable provenance.</p>
-          <ul class="chips">
-            <li>SQLite FTS5</li><li>RRF hybrid retrieval</li><li>bge-small ONNX embeddings</li><li>fastembed</li><li>plugin systems</li><li>provenance auditing</li><li>Ollama</li>
-          </ul>
+          <h3>spec-and-agents/</h3>
+          <p class="sg-desc">HoardCore: FTS5 + dense ONNX (RRF k=60) with [V#N] audit. TAM: frozen spec to signed Monofile v1.0.0, author-run case study.</p>
         </div>
         <div class="skill-group">
-          <h3>infrastructure/</h3>
-          <p class="sg-desc">Production Linux servers and the free-tier pipeline behind every project.</p>
-          <ul class="chips">
-            <li>Ubuntu Server</li><li>LAMP</li><li>Apache</li><li>MySQL</li><li>DNS</li><li>LXQt</li><li>Docker</li><li>Git</li><li>Bash</li>
-          </ul>
+          <h3>production-linux/</h3>
+          <p class="sg-desc">The CPSU server above: Ubuntu, LAMP, internal DNS, LXQt. Five+ staff on remote FTP. No repository &mdash; internal deployment.</p>
         </div>
       </div>
     </div>
@@ -310,7 +289,7 @@
           <div class="tl-when">2025</div>
           <div class="tl-body">
             <h3>CPSU production server</h3>
-            <p>Designed and deployed a full production Linux server for Central Philippines State University &mdash; LAMP stack, internal DNS, LXQt desktop. Remote FTP access let 5+ teaching staff update content without visiting the server. Awarded Best in On-the-Job Training.</p>
+            <p>Deployed a production Linux server for CPSU Hinigaran. Five+ teaching staff update content by remote FTP without visiting the server room.</p>
           </div>
         </li>
         <li class="tl-item">
@@ -318,15 +297,15 @@
           <div class="tl-when">2026 &middot; may</div>
           <div class="tl-body">
             <h3>HiliSenti v1 released</h3>
-            <p>The first multi-domain sentiment dataset for Hiligaynon went public: 23,337 sentences with a permanent DOI. Within 48 hours it drew 40+ downloads, 14,600+ Reddit views, 141 upvotes, and unsolicited commercial interest.</p>
+            <p>First Hiligaynon sentiment dataset went public with a DOI (<a href="https://doi.org/10.57967/hf/8737" target="_blank" rel="noopener noreferrer">10.57967/hf/8737</a>). 40+ downloads and 14,600+ Reddit views in 48 hours.</p>
           </div>
         </li>
         <li class="tl-item">
           <div class="tl-node" aria-hidden="true"></div>
           <div class="tl-when">2026 &middot; jul</div>
           <div class="tl-body">
-            <h3>TagaSenti scales the pipeline</h3>
-            <p>Applied the validated HiliSenti methodology to Tagalog: 35,686 sentences with targeted adversarial augmentation across eight real failure categories. The entire pipeline ran in six days on free Colab.</p>
+            <h3>TagaSenti on free Colab</h3>
+            <p>Ran the HiliSenti pipeline on Tagalog in six days on free Colab, with ~10k adversarial rows. The higher v4 checkpoint was pruned unpublished, so v6 shipped.</p>
           </div>
         </li>
         <li class="tl-item">
@@ -334,7 +313,7 @@
           <div class="tl-when">2026 &middot; aug</div>
           <div class="tl-body">
             <h3>FiliSenti ships</h3>
-            <p>The unified Tagalog-Hiligaynon model reached 0.8915 macro F1, was quantized to INT8 ONNX, and shipped inside a Flutter app that runs fully offline. Getting there meant porting SentencePiece to pure Dart.</p>
+            <p>Unified model shipped in Flutter. The blocker was porting SentencePiece to pure Dart; the model is sideloaded, not bundled.</p>
           </div>
         </li>
         <li class="tl-item">
@@ -342,44 +321,44 @@
           <div class="tl-when">2026 &middot; sep</div>
           <div class="tl-body">
             <h3>HoardCore opens up</h3>
-            <p>The agent research toolkit went public: a local SQLite vault with hybrid retrieval and machine-verified [V]/[E]/[H] provenance. Stress-tested on frontier CS problems, with every proof committed in-repo.</p>
+            <p>Opened the research toolkit: a local SQLite vault agents cite from, with [V#N] claims a CLI audit checks against the cited source.</p>
           </div>
         </li>
         <li class="tl-item">
           <div class="tl-node" aria-hidden="true"></div>
-          <div class="tl-when">2026 &middot; grad</div>
+          <div class="tl-when">2026 &middot; dec</div>
           <div class="tl-body">
-            <h3>BSIT, with Best in Programmer</h3>
-            <p>Graduated from Central Philippines State University &mdash; Hinigaran Campus, Negros Occidental. Awarded <strong>Best in Programmer</strong> (1 of 3 among 140 BSIT graduates) and, as sole recipient, <strong>Best in On-the-Job Training</strong> for the production server deployment.</p>
+            <h3>Monofile under TAM</h3>
+            <p>Monofile reached v1.5.0 signed sideloads, verified on a TECNO KL6 (Android 14), built under TAM from a frozen spec. Play release waits on name clearance, closed testing, and Pro billing.</p>
           </div>
         </li>
         <li class="tl-item">
           <div class="tl-node" aria-hidden="true"></div>
-          <div class="tl-when">next</div>
+          <div class="tl-when">2026 &middot; grad &rarr; next</div>
           <div class="tl-body">
-            <h3>arXiv paper in preparation</h3>
-            <p>Formal write-up of the HiliSenti work underway, alongside the long game: open infrastructure for Filipino NLP that compounds into citable, grantable assets.</p>
+            <h3>BSIT, CPSU Hinigaran</h3>
+            <p>Graduated BSIT at Central Philippines State University &mdash; Hinigaran Campus. Next: the HiliSenti paper in preparation, and Monofile&rsquo;s Play launch gates.</p>
           </div>
         </li>
       </ol>
-      <div class="focus-callout">
-        <div class="eyebrow">$ cat ~/current_focus.txt</div>
-        <p>Building the default open-source infrastructure for Filipino NLP &mdash; datasets, edge models, benchmarks, and agent tooling that compound into citable, grantable assets.</p>
-      </div>
     </div>
   </section>
 
   <section id="contact" class="section contact">
     <div class="container">
       <h2>Get in touch</h2>
-      <p class="note">Questions about the work, or a project involving low-resource language tech. Email is the fastest way to reach me.</p>
+      <p class="note">Questions about the datasets, or a collaboration on low-resource Filipino language tech? Email is fastest.</p>
       <div class="links">
-        <a class="btn" href="https://github.com/jjjardev" target="_blank" rel="noopener noreferrer">GitHub</a>
-        <a class="btn" href="https://huggingface.co/jjjardev" target="_blank" rel="noopener noreferrer">Hugging Face</a>
-        <a class="btn" href="https://linkedin.com/in/jessie-james-jarder-2661b83b7" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-        <a class="btn" href="https://bsky.app/profile/jjjardev" target="_blank" rel="noopener noreferrer">Bluesky</a>
+        <a class="btn" href="mailto:jj.jarder.dev@gmail.com">jj.jarder.dev@gmail.com</a>
+        <button class="email" type="button" id="email" data-addr="jj.jarder.dev@gmail.com" aria-label="Copy email address">copy address</button>
       </div>
-      <button class="email" type="button" id="email" data-addr="jj.jarder.dev@gmail.com">jj.jarder.dev@gmail.com</button>
+      <p class="note" style="margin-top:22px">
+        <a href="https://github.com/jjjardev" target="_blank" rel="noopener noreferrer">GitHub &mdash; code and releases</a>
+        &middot;
+        <a href="https://huggingface.co/jjjardev" target="_blank" rel="noopener noreferrer">Hugging Face &mdash; models and datasets</a>
+        &middot;
+        <a href="https://linkedin.com/in/jessie-james-jarder-2661b83b7" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      </p>
     </div>
   </section>
 </main>
@@ -388,11 +367,11 @@
   <div class="container foot-in">
     <span>$ echo "built by hand"</span>
     <span>vanilla html/css/js &middot; zero dependencies &middot; no trackers</span>
-    <a href="https://github.com/jjjardev/github_page_portfolio" target="_blank" rel="noopener noreferrer">view source</a>
+    <span><a href="https://bsky.app/profile/jjjardev" target="_blank" rel="noopener noreferrer">Bluesky</a> &middot; <a href="https://github.com/jjjardev/github_page_portfolio" target="_blank" rel="noopener noreferrer">view source</a></span>
   </div>
 </footer>
 
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Person","@id":"https://jjjardev.github.io/github_page_portfolio/#person","name":"Jessie James T. Jarder","jobTitle":"NLP Engineer","url":"https://jjjardev.github.io/github_page_portfolio/","email":"mailto:jj.jarder.dev@gmail.com","address":{"@type":"PostalAddress","addressRegion":"Negros Occidental","addressCountry":"PH"},"knowsAbout":["low-resource NLP","on-device AI","mobile ML","sentiment analysis","retrieval-augmented generation","agent tooling"],"sameAs":["https://github.com/jjjardev","https://huggingface.co/jjjardev","https://linkedin.com/in/jessie-james-jarder-2661b83b7","https://bsky.app/profile/jjjardev"],"alumniOf":{"@type":"EducationalOrganization","name":"Central Philippines State University - Hinigaran Campus","department":"Bachelor of Science in Information Technology","address":{"@type":"PostalAddress","addressLocality":"Negros Occidental","addressCountry":"PH"}},"award":["Best in Programmer (1 of 3 among 140 BSIT graduates)","Best in On-the-Job Training (sole recipient)"]},{"@type":"WebSite","name":"Jessie James T. Jarder - Portfolio","url":"https://jjjardev.github.io/github_page_portfolio/","about":{"@id":"https://jjjardev.github.io/github_page_portfolio/#person"}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Person","@id":"https://jjjardev.github.io/github_page_portfolio/#person","name":"Jessie James T. Jarder","jobTitle":"ML Builder","url":"https://jjjardev.github.io/github_page_portfolio/","email":"mailto:jj.jarder.dev@gmail.com","address":{"@type":"PostalAddress","addressRegion":"Negros Occidental","addressCountry":"PH"},"knowsAbout":["low-resource NLP","Filipino NLP","Tagalog and Hiligaynon sentiment analysis","dataset curation and benchmarking","on-device AI","mobile ML","INT8 ONNX","retrieval-augmented generation","agent tooling","spec-driven development","single-file Android apps","Linux server administration"],"sameAs":["https://github.com/jjjardev","https://huggingface.co/jjjardev","https://linkedin.com/in/jessie-james-jarder-2661b83b7","https://bsky.app/profile/jjjardev"],"alumniOf":{"@type":"EducationalOrganization","name":"Central Philippines State University - Hinigaran Campus","address":{"@type":"PostalAddress","addressRegion":"Negros Occidental","addressCountry":"PH"}},"award":["Best in Programmer (1 of 3 among 140 BSIT graduates)","Best in On-the-Job Training (sole recipient)"]},{"@type":"WebSite","name":"Jessie James T. Jarder - Portfolio","url":"https://jjjardev.github.io/github_page_portfolio/","about":{"@id":"https://jjjardev.github.io/github_page_portfolio/#person"}}]}</script>
 
 <script src="script.js"></script>
 </body>
