@@ -189,10 +189,41 @@
         </div>
       </article>
 
-      <div class="method-strip">
-        <div class="stat-label">the artifact method (tam)</div>
-        <p>You answer forced-choice questions and freeze a spec &mdash; <code>spec.md</code>, <code>decisions.md</code>, <code>open-questions.md</code>. An agent builds between gates; you decide at each gate. Android driver-tested; web driver-level only; iOS untested. Monofile shipped signed v1.0.0 under this method &mdash; author-run case study, no independent metered study yet. Its built-in Stages 0/1 absorbed the earlier artifact-spec skill (archived 2026-12-06). <a href="https://github.com/jjjardev/the-artifact-method" target="_blank" rel="noopener noreferrer">Method &rarr;</a> &middot; <a href="https://github.com/jjjardev/the-artifact-method/blob/main/docs/case-study-monofile.md" target="_blank" rel="noopener noreferrer">Monofile case study &rarr;</a> &middot; <a href="https://www.skills.sh/jjjardev/the-artifact-method" target="_blank" rel="noopener noreferrer">skills.sh &rarr;</a></p>
-      </div>
+      <article class="modelcard" id="tam">
+        <div class="mc-head">
+          <span class="mc-id">jjjardev/the-artifact-method</span>
+          <div class="mc-tags"><span>spec-driven</span><span>human-gated</span><span>agent-skill</span></div>
+        </div>
+        <div class="mc-body">
+          <div class="mc-main">
+            <div class="kicker">Human-orchestrated method</div>
+            <h3>The Artifact Method (TAM)</h3>
+            <p>You answer forced-choice questions and freeze a spec. An agent builds between gates; you decide at each gate. The human owns intent, the contract, what happens next, and every checkpoint &mdash; the agent does the implementation, audits, and device testing.</p>
+            <ul>
+              <li>Stage 0/1 is built in: forced-choice rounds with a visible completeness meter, ending in a frozen <code>spec/spec.md</code>, <code>decisions.md</code>, and <code>open-questions.md</code>. No build starts from a draft. (This absorbed the earlier artifact-spec skill, archived 2026-12-06.)</li>
+              <li>Gates check receipts, not opinions: analyzer and tests, correctness then design audits, a pre-push sweep, and real-device runs. The first artifact never ships.</li>
+              <li>Run only the tier you need &mdash; Tier 1 is the frozen spec in one sitting; Tier 4 is shipped, device-verified evidence.</li>
+              <li>Proof, scoped honestly: Monofile was taken from frozen spec to signed v1.0.0 under TAM. Same author &mdash; a separate-project case study, no independent metered study yet.</li>
+            </ul>
+            <p class="why"><span class="why-label">decision</span>Moved the decisions before the code and the verification to checkpoints with receipts, because silent assumptions are the expensive failures &mdash; twenty questions at hour zero beat a confident wrong guess executed at hour six.</p>
+            <div class="links">
+              <a class="btn" href="https://github.com/jjjardev/the-artifact-method" target="_blank" rel="noopener noreferrer">GitHub repository</a>
+              <a class="btn" href="https://github.com/jjjardev/the-artifact-method/blob/main/docs/case-study-monofile.md" target="_blank" rel="noopener noreferrer">Monofile case study</a>
+              <a href="https://www.skills.sh/jjjardev/the-artifact-method" target="_blank" rel="noopener noreferrer">skills.sh listing &rarr;</a>
+            </div>
+            <dl class="meta">
+              <div><dt>contract</dt><dd>frozen spec trio before any build; amendments logged and re-frozen</dd></div>
+              <div><dt>roles</dt><dd>Oracle (human) &middot; Scribe, Builder, Swarm (agent)</dd></div>
+              <div><dt>pipeline</dt><dd>interview, build, triage, audit, package, device acceptance, fix, release</dd></div>
+              <div><dt>today</dt><dd>Android driver-tested &middot; web driver-level &middot; iOS untested</dd></div>
+              <div><dt>install</dt><dd>MIT skill &middot; <code>npx skills add jjjardev/the-artifact-method</code></dd></div>
+            </dl>
+          </div>
+          <div class="mc-side">
+            <img src="tam-logo.svg" loading="lazy" decoding="async" width="512" height="512" alt="The Artifact Method logo" class="logo-img">
+          </div>
+        </div>
+      </article>
 
       <article class="modelcard">
         <div class="mc-head">
