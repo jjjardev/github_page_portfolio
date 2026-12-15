@@ -56,7 +56,7 @@
     </div>
     <p>I build Filipino sentiment datasets and models that run on a phone after the model file is placed.</p>
     <p>I curated HiliSenti and TagaSenti, fine-tuned XLM-RoBERTa-large, quantized it to INT8 ONNX, and shipped it in Flutter.</p>
-    <p class="creds">BSIT, Central Philippines State University &mdash; Hinigaran &middot; Best in Programmer (1 of 3 among 140) &middot; Best in On-the-Job Training (sole recipient), Negros Occidental, Philippines.</p>
+    <p class="creds">BSIT, Central Philippines State University, Hinigaran &middot; Best in Programmer (1 of 3 among 140) &middot; Best in On-the-Job Training (sole recipient), Negros Occidental, Philippines.</p>
     <div class="stats">
       <span class="stat">56,781 training sentences</span>
       <span class="stat">0.8915 test macro-F1</span>
@@ -119,7 +119,7 @@
         <article class="card">
           <div class="tag">Dataset &middot; suite input 01</div>
           <h3>HiliSenti v1</h3>
-          <p>The first large-scale multi-domain sentiment dataset for Hiligaynon, a language spoken by over 10 million people. 23,337 sentences with natural Tagalog/English code-switching, hybrid human&ndash;AI annotation. The 93.5% baseline is first reported &mdash; there was nothing to beat yet.</p>
+          <p>The first large-scale multi-domain sentiment dataset for Hiligaynon, a language spoken by over 10 million people. 23,337 sentences with natural Tagalog/English code-switching, hybrid human&ndash;AI annotation. The 93.5% baseline is first reported. There was nothing to beat yet.</p>
           <div class="meta-row">
             <span class="metric">93.5% accuracy</span>
             <span>
@@ -151,9 +151,9 @@
       </div>
 
       <div class="proof-strip">
-        <div class="stat-label">benchmark &mdash; 13 models, 6 scoring sets</div>
+        <div class="stat-label">benchmark: 13 models, 6 scoring sets</div>
         <p>Three-class means: FiliSenti 0.7572, HiliSenti model 0.7024, TagaSenti model 0.6873; best outsider 0.6206. Caveat, stated in the repo: the TagaSenti and Hiligaynon sets are in my training data and the FiliSenti&ndash;TagaSenti overlap was not row-checked; without TagaSenti the mean is 0.7221 vs 0.7138. Binary neutral-free scores are a different metric and are not ranked against these. <a href="https://github.com/jjjardev/filisenti-benchmark" target="_blank" rel="noopener noreferrer">Read the run (CSV + notebook) &rarr;</a></p>
-        <p>Downstream: <a href="https://github.com/jjjardev/pulso_n8n" target="_blank" rel="noopener noreferrer">Review Pulso</a> runs the TagaSenti INT8 model in a self-hosted n8n pipeline &mdash; Filipino review CSV in, one-page A4 PDF out, no API keys.</p>
+        <p>Downstream: <a href="https://github.com/jjjardev/pulso_n8n" target="_blank" rel="noopener noreferrer">Review Pulso</a> runs the TagaSenti INT8 model in a self-hosted n8n pipeline: Filipino review CSV in, one-page A4 PDF out, no API keys.</p>
       </div>
 
       <article class="modelcard">
@@ -164,13 +164,13 @@
         <div class="mc-body">
           <div class="mc-main">
             <h3>Monofile</h3>
-            <p>An Android app that runs single-file apps written by any AI &mdash; <code>.html</code>, <code>.py</code>, or one hybrid file &mdash; completely offline, each with its own private SQLite database. Share or paste a file in, approve what it asks for, and it runs. No account, no telemetry, no servers. Built under <a href="https://github.com/jjjardev/the-artifact-method" target="_blank" rel="noopener noreferrer">the method below &rarr;</a></p>
+            <p>An Android app that runs single-file apps written by any AI (<code>.html</code>, <code>.py</code>, or one hybrid file), completely offline, each with its own private SQLite database. Share or paste a file in, approve what it asks for, and it runs. No account, no telemetry, no servers. Built under <a href="https://github.com/jjjardev/the-artifact-method" target="_blank" rel="noopener noreferrer">the method below &rarr;</a></p>
             <ul>
               <li>HTML runs in its own WebView sandbox. Python runs in Pyodide 314.0.8, standard library only, no sockets.</li>
               <li>A file reaches its private database only through a token-checked bridge, parameterized SQL only. Network hosts are declared in its manifest and approved by you before it runs.</li>
-              <li>Upgrades snapshot the database, dry-run migrations on a copy, then apply &mdash; with one-tap rollback.</li>
+              <li>Upgrades snapshot the database, dry-run migrations on a copy, then apply, with one-tap rollback.</li>
             </ul>
-            <p class="why"><span class="why-label">decision</span>I kept downloaded native/dex code out. The runtime is bundled and hash-verified; a shared file stays a file until you approve it. Example apps live in a separate <a href="https://github.com/jjjardev/monofile-apps" target="_blank" rel="noopener noreferrer">depository</a> &mdash; nothing is bundled in the APK.</p>
+            <p class="why"><span class="why-label">decision</span>I kept downloaded native/dex code out. The runtime is bundled and hash-verified; a shared file stays a file until you approve it. Example apps live in a separate <a href="https://github.com/jjjardev/monofile-apps" target="_blank" rel="noopener noreferrer">depository</a>. Nothing is bundled in the APK.</p>
             <p class="spec-line">Signed sideloads v1.0.0&ndash;v1.5.0, verified on a TECNO KL6 (Android 14). Not on Play yet: name clearance, closed testing, and one-time Pro billing are still pending.</p>
             <div class="links">
               <a class="btn" href="https://github.com/jjjardev/Monofile" target="_blank" rel="noopener noreferrer" aria-label="Monofile on GitHub">GitHub repository</a>
@@ -198,14 +198,14 @@
           <div class="mc-main">
             <div class="kicker">Human-orchestrated method</div>
             <h3>The Artifact Method (TAM)</h3>
-            <p>You answer forced-choice questions and freeze a spec. An agent builds between gates; you decide at each gate. The human owns intent, the contract, what happens next, and every checkpoint &mdash; the agent does the implementation, audits, and device testing.</p>
+            <p>You answer forced-choice questions and freeze a spec. An agent builds between gates; you decide at each gate. The human owns intent, the contract, what happens next, and every checkpoint. The agent does the implementation, audits, and device testing.</p>
             <ul>
               <li>Stage 0/1 is built in: forced-choice rounds with a visible completeness meter, ending in a frozen <code>spec/spec.md</code>, <code>decisions.md</code>, and <code>open-questions.md</code>. No build starts from a draft. (This absorbed the earlier artifact-spec skill, archived 2026-12-06.)</li>
               <li>Gates check receipts, not opinions: analyzer and tests, correctness then design audits, a pre-push sweep, and real-device runs. The first artifact never ships.</li>
-              <li>Run only the tier you need &mdash; Tier 1 is the frozen spec in one sitting; Tier 4 is shipped, device-verified evidence.</li>
-              <li>Proof, scoped honestly: Monofile was taken from frozen spec to signed v1.0.0 under TAM. Same author &mdash; a separate-project case study, no independent metered study yet.</li>
+              <li>Run only the tier you need. Tier 1 is the frozen spec in one sitting; Tier 4 is shipped, device-verified evidence.</li>
+              <li>Proof, scoped honestly: Monofile was taken from frozen spec to signed v1.0.0 under TAM. Same author. It is a separate-project case study, with no independent metered study yet.</li>
             </ul>
-            <p class="why"><span class="why-label">decision</span>Moved the decisions before the code and the verification to checkpoints with receipts, because silent assumptions are the expensive failures &mdash; twenty questions at hour zero beat a confident wrong guess executed at hour six.</p>
+            <p class="why"><span class="why-label">decision</span>Moved the decisions before the code and the verification to checkpoints with receipts, because silent assumptions are the expensive failures: twenty questions at hour zero beat a confident wrong guess executed at hour six.</p>
             <div class="links">
               <a class="btn" href="https://github.com/jjjardev/the-artifact-method" target="_blank" rel="noopener noreferrer">GitHub repository</a>
               <a class="btn" href="https://github.com/jjjardev/the-artifact-method/blob/main/docs/case-study-monofile.md" target="_blank" rel="noopener noreferrer">Monofile case study</a>
@@ -235,14 +235,14 @@
             <h3>HoardCore</h3>
             <p>HoardCore is not an agent harness. It hosts no LLM and manages no context. Your agent reads <code>skill.md</code> and calls the CLI: pages and local files go into a SQLite vault, and retrieval fuses FTS5 with dense ONNX vectors by RRF (k=60).</p>
             <ul>
-              <li>One <code>research</code> command is one DISCOVER &rarr; INGEST &rarr; RECALL &rarr; EMIT pass. <code>skill.md</code> loops it &mdash; 3, 6, or 10 passes.</li>
-              <li>Only <code>[V#N]</code> citations are machine-audited &mdash; verbatim in the cited source. <code>[E]</code> and <code>[H]</code> are labels, not verification.</li>
+              <li>One <code>research</code> command is one DISCOVER &rarr; INGEST &rarr; RECALL &rarr; EMIT pass. <code>skill.md</code> loops it: 3, 6, or 10 passes.</li>
+              <li>Only <code>[V#N]</code> citations are machine-audited: verbatim in the cited source. <code>[E]</code> and <code>[H]</code> are labels, not verification.</li>
               <li>Four plugin groups (parsers, fetchers, providers, chunkers) plus an event bus. If the dense model is unavailable, retrieval falls back to sparse hashing; an FTS fast path can skip the vector scan when keywords fill the results.</li>
             </ul>
-            <p class="why"><span class="why-label">decision</span>Embeddings run through fastembed on ONNX Runtime (default model BAAI/bge-small-en-v1.5), not PyTorch &mdash; retrieval runs on CPU, no GPU.</p>
+            <p class="why"><span class="why-label">decision</span>Embeddings run through fastembed on ONNX Runtime (default model BAAI/bge-small-en-v1.5), not PyTorch. Retrieval runs on CPU, no GPU.</p>
             <div class="links">
               <a class="btn" href="https://github.com/jjjardev/HoardCore" target="_blank" rel="noopener noreferrer">GitHub repository</a>
-              <a href="https://github.com/jjjardev/HoardCore/blob/main/skill.md" target="_blank" rel="noopener noreferrer">skill.md &mdash; the agent manual &rarr;</a>
+              <a href="https://github.com/jjjardev/HoardCore/blob/main/skill.md" target="_blank" rel="noopener noreferrer">skill.md: the agent manual &rarr;</a>
             </div>
             <dl class="meta">
               <div><dt>task</dt><dd>research memory for agents (not a harness)</dd></div>
@@ -260,12 +260,12 @@
             <div class="tag">Mobile App</div>
             <h3>TalaKo</h3>
             <p>An offline Android app for sari-sari stores, replacing the paper credit notebook. Mine was inconsistent enough to lose track. The packaged APK asks for no <code>INTERNET</code> permission.</p>
-            <p class="why"><span class="why-label">decision</span>Money is integer centavos in on-device SQLite (schema v8), so totals are exact. Backups are plain files you control &mdash; JSON with checksum, or the raw database.</p>
+            <p class="why"><span class="why-label">decision</span>Money is integer centavos in on-device SQLite (schema v8), so totals are exact. Backups are plain files you control: JSON with checksum, or the raw database.</p>
           </div>
           <div class="side">
             <ul>
               <li>Credit Book: partial payments (overpayment rejected), overdue flags at 7+ and 14+ days, Undo after save and payment</li>
-              <li>Shelf is macro only &mdash; no counting, ever. Tap cycles Well Stocked &rarr; Running Low &rarr; Out of Stock; the shopping list builds itself from Low and Out</li>
+              <li>Shelf is macro only: no counting, ever. Tap cycles Well Stocked &rarr; Running Low &rarr; Out of Stock; the shopping list builds itself from Low and Out</li>
             </ul>
             <div class="meta-row">
               <span class="metric">v2.17.1 &middot; 84 tests &middot; schema v8</span>
@@ -281,7 +281,7 @@
 
       <div class="deploy-note">
         <div class="stat-label">2025 &middot; cpsu linux server</div>
-        <p>In 2025 I deployed a production Ubuntu Server for Central Philippines State University &mdash; Hinigaran Campus (Apache, PHP, MySQL, internal DNS). I chose LXQt for low resource use and a GUI non-technical staff already knew. Five+ teaching staff update web content by remote FTP; I coordinated deployment of the third-party Transcript of Records system into the admin dashboard. <span class="muted">Production deployment &mdash; no public repository.</span></p>
+        <p>In 2025 I deployed a production Ubuntu Server for Central Philippines State University, Hinigaran Campus (Apache, PHP, MySQL, internal DNS). I chose LXQt for low resource use and a GUI non-technical staff already knew. Five+ teaching staff update web content by remote FTP; I coordinated deployment of the third-party Transcript of Records system into the admin dashboard. <span class="muted">Production deployment. No public repository.</span></p>
       </div>
     </div>
   </section>
@@ -305,7 +305,7 @@
         </div>
         <div class="skill-group">
           <h3>production-linux/</h3>
-          <p class="sg-desc">The CPSU server above: Ubuntu, LAMP, internal DNS, LXQt. Five+ staff on remote FTP. No repository &mdash; internal deployment.</p>
+          <p class="sg-desc">The CPSU server above: Ubuntu, LAMP, internal DNS, LXQt. Five+ staff on remote FTP. No repository. Internal deployment.</p>
         </div>
       </div>
     </div>
@@ -336,7 +336,7 @@
           <div class="tl-when">2026 &middot; may</div>
           <div class="tl-body">
             <h3>BSIT graduate, CPSU Hinigaran</h3>
-            <p>Graduated BSIT at Central Philippines State University &mdash; Hinigaran Campus in May 2026.</p>
+            <p>Graduated BSIT at Central Philippines State University, Hinigaran Campus in May 2026.</p>
           </div>
         </li>
         <li class="tl-item">
@@ -392,9 +392,9 @@
         <button class="email" type="button" id="email" data-addr="jj.jarder.dev@gmail.com" aria-label="Copy email address">copy address</button>
       </div>
       <p class="note" style="margin-top:22px">
-        <a href="https://github.com/jjjardev" target="_blank" rel="noopener noreferrer">GitHub &mdash; code and releases</a>
+        <a href="https://github.com/jjjardev" target="_blank" rel="noopener noreferrer">GitHub: code and releases</a>
         &middot;
-        <a href="https://huggingface.co/jjjardev" target="_blank" rel="noopener noreferrer">Hugging Face &mdash; models and datasets</a>
+        <a href="https://huggingface.co/jjjardev" target="_blank" rel="noopener noreferrer">Hugging Face: models and datasets</a>
         &middot;
         <a href="https://linkedin.com/in/jessie-james-jarder-2661b83b7" target="_blank" rel="noopener noreferrer">LinkedIn</a>
       </p>
