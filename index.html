@@ -4,12 +4,12 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Jessie James T. Jarder &middot; ML Builder</title>
-<meta name="description" content="Jessie James T. Jarder, ML Builder in Negros Occidental. Filipino NLP datasets and on-device models, Monofile, HoardCore, and the spec-driven method behind them.">
+<meta name="description" content="Jessie James T. Jarder, ML Builder in Negros Occidental. Filipino NLP datasets and on-device models, CubbiFile, HoardCore, and the spec-driven method behind them.">
 <link rel="canonical" href="https://jjjardev.github.io/github_page_portfolio/">
 <link rel="icon" href='data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><rect width="32" height="32" fill="%238b5cf6"/><text x="16" y="23" font-family="monospace" font-size="19" font-weight="700" fill="%23000000" text-anchor="middle">J</text></svg>'>
 <meta name="theme-color" content="#000000">
 <meta property="og:title" content="Jessie James T. Jarder &middot; ML Builder">
-<meta property="og:description" content="Filipino NLP datasets and on-device models, Monofile, HoardCore, and the frozen-spec method behind them.">
+<meta property="og:description" content="Filipino NLP datasets and on-device models, CubbiFile, HoardCore, and the frozen-spec method behind them.">
 <meta property="og:type" content="profile">
 <meta property="og:url" content="https://jjjardev.github.io/github_page_portfolio/">
 <meta property="og:image" content="https://jjjardev.github.io/github_page_portfolio/og.png">
@@ -18,7 +18,7 @@
 <meta property="og:image:alt" content="Terminal-style banner: Jessie James T. Jarder, ML Builder - On-Device AI - Low-Resource NLP">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Jessie James T. Jarder &middot; ML Builder">
-<meta name="twitter:description" content="Filipino NLP datasets and on-device models, Monofile, HoardCore, and the frozen-spec method behind them.">
+<meta name="twitter:description" content="Filipino NLP datasets and on-device models, CubbiFile, HoardCore, and the frozen-spec method behind them.">
 <meta name="twitter:image" content="https://jjjardev.github.io/github_page_portfolio/og.png">
 <link rel="stylesheet" href="style.css">
 </head>
@@ -158,33 +158,34 @@
 
       <article class="modelcard">
         <div class="mc-head">
-          <span class="mc-id">jjjardev/Monofile</span>
+          <span class="mc-id">jjjardev/CubbiFile</span>
           <div class="mc-tags"><span>android</span><span>offline</span><span>single-file</span></div>
         </div>
         <div class="mc-body">
           <div class="mc-main">
-            <h3>Monofile</h3>
-            <p>An Android app that runs single-file apps written by any AI (<code>.html</code>, <code>.py</code>, or one hybrid file), completely offline, each with its own private SQLite database. Share or paste a file in, approve what it asks for, and it runs. No account, no telemetry, no servers. Built under <a href="https://github.com/jjjardev/the-artifact-method" target="_blank" rel="noopener noreferrer">the method below &rarr;</a></p>
+            <h3>CubbiFile</h3>
+            <p>An Android app that runs single-file apps written by any AI (<code>.html</code>, <code>.py</code>, or one hybrid file), completely offline, each with its own private SQLite database. Share or paste a file in, approve what it asks for, and it runs. No account, no telemetry, no servers. The successor to Monofile (archived), built under <a href="https://github.com/jjjardev/the-artifact-method" target="_blank" rel="noopener noreferrer">the method below &rarr;</a></p>
             <ul>
-              <li>HTML runs in its own WebView sandbox. Python runs in Pyodide 314.0.8, standard library only, no sockets.</li>
+              <li>HTML runs in its own WebView sandbox. Python runs in Pyodide 314.0.8, standard library only, no sockets; hybrid files run both.</li>
               <li>A file reaches its private database only through a token-checked bridge, parameterized SQL only. Network hosts are declared in its manifest and approved by you before it runs.</li>
-              <li>Upgrades snapshot the database, dry-run migrations on a copy, then apply, with one-tap rollback.</li>
+              <li>Upgrades snapshot the database, dry-run migrations on a copy, check integrity + schema diff, then apply, with one-tap rollback and version history.</li>
+              <li>Exported Monofile app files import into CubbiFile with manifest, schema, hosts and embedded saved data (D115); old Monofile libraries, keys and backups do not migrate.</li>
             </ul>
-            <p class="why"><span class="why-label">decision</span>I kept downloaded native/dex code out. The runtime is bundled and hash-verified; a shared file stays a file until you approve it. Example apps live in a separate <a href="https://github.com/jjjardev/monofile-apps" target="_blank" rel="noopener noreferrer">depository</a>. Nothing is bundled in the APK.</p>
-            <p class="spec-line">Signed sideloads v1.0.0&ndash;v1.5.0, verified on a TECNO KL6 (Android 14). Not on Play yet: name clearance, closed testing, and one-time Pro billing are still pending.</p>
+            <p class="why"><span class="why-label">decision</span>I kept downloaded native/dex code out. The runtime is bundled and hash-verified; a shared file stays a file until you approve it. I kept the same logo/icon/splash as Monofile across the identity change, and kept the new application id so CubbiFile installs beside the archived app. Example apps live in a separate <a href="https://github.com/jjjardev/cubbifile-apps" target="_blank" rel="noopener noreferrer">depository</a>. Nothing is bundled in the APK.</p>
+            <p class="spec-line">Public GitHub release v1.0.0 (signed universal + arm64 APK, AAB), verified on a TECNO KL6 (Android 14), with 12 apps transferred from Monofile with saved data. Not on Play yet: name clearance, closed testing, and one-time Pro billing are still pending.</p>
             <div class="links">
-              <a class="btn" href="https://github.com/jjjardev/Monofile" target="_blank" rel="noopener noreferrer" aria-label="Monofile on GitHub">GitHub repository</a>
-              <a class="btn" href="https://github.com/jjjardev/Monofile/releases" target="_blank" rel="noopener noreferrer" aria-label="Monofile releases and APK downloads">Download APK</a>
+              <a class="btn" href="https://github.com/jjjardev/CubbiFile" target="_blank" rel="noopener noreferrer" aria-label="CubbiFile on GitHub">GitHub repository</a>
+              <a class="btn" href="https://github.com/jjjardev/CubbiFile/releases" target="_blank" rel="noopener noreferrer" aria-label="CubbiFile releases and APK downloads">Download APK</a>
             </div>
             <p class="spec-line">Android API 26+ &middot; Flutter + Pyodide &middot; Apache-2.0</p>
           </div>
           <div class="mc-side">
-            <img src="monofile-icon.svg" loading="lazy" decoding="async" width="512" height="512" alt="Monofile app icon" class="logo-img">
+            <img src="cubbifile-icon.svg" loading="lazy" decoding="async" width="512" height="512" alt="CubbiFile app icon" class="logo-img">
             <div class="mc-shots">
-            <figure class="shot"><img src="monofile-library.webp" loading="lazy" decoding="async" width="500" height="1139" alt="Monofile library screen with installed single-file apps, captured on a real device"></figure>
-            <figure class="shot"><img src="monofile-builder.webp" loading="lazy" decoding="async" width="500" height="1139" alt="Monofile Builder guide screen with prompt picker for HTML, Python, and hybrid apps"></figure>
+            <figure class="shot"><img src="cubbifile-library.webp" loading="lazy" decoding="async" width="500" height="1139" alt="CubbiFile library screen with installed single-file apps, captured on a real device"></figure>
+            <figure class="shot"><img src="cubbifile-weather.webp" loading="lazy" decoding="async" width="500" height="1139" alt="Hinigaran Daily Weather app running in CubbiFile with restored saved data and live weather, captured on a real device"></figure>
             </div>
-            <p class="shots-cap">library + builder prompts, real device</p>
+            <p class="shots-cap">library + running app, real device</p>
           </div>
         </div>
       </article>
@@ -203,11 +204,12 @@
               <li>Stage 0/1 is built in: forced-choice rounds with a visible completeness meter, ending in a frozen <code>spec/spec.md</code>, <code>decisions.md</code>, and <code>open-questions.md</code>. No build starts from a draft. (This absorbed the earlier artifact-spec skill, archived 2026-12-06.)</li>
               <li>Gates check receipts, not opinions: analyzer and tests, correctness then design audits, a pre-push sweep, and real-device runs. The first artifact never ships.</li>
               <li>Run only the tier you need. Tier 1 is the frozen spec in one sitting; Tier 4 is shipped, device-verified evidence.</li>
-              <li>Proof, scoped honestly: Monofile was taken from frozen spec to signed v1.0.0 under TAM. Same author. It is a separate-project case study, with no independent metered study yet.</li>
+              <li>Proof, scoped honestly: Monofile was taken from frozen spec to signed v1.0.0 under TAM, then carried through the CubbiFile rebrand and public 1.0.0 release (Monofile archived with a notice). Same author. Separate-project case study, no independent metered study yet.</li>
             </ul>
             <p class="why"><span class="why-label">decision</span>Moved the decisions before the code and the verification to checkpoints with receipts, because silent assumptions are the expensive failures: twenty questions at hour zero beat a confident wrong guess executed at hour six.</p>
             <div class="links">
               <a class="btn" href="https://github.com/jjjardev/the-artifact-method" target="_blank" rel="noopener noreferrer">GitHub repository</a>
+              <a class="btn" href="https://github.com/jjjardev/the-artifact-method/blob/main/docs/case-study-cubbifile.md" target="_blank" rel="noopener noreferrer">CubbiFile case study</a>
               <a class="btn" href="https://github.com/jjjardev/the-artifact-method/blob/main/docs/case-study-monofile.md" target="_blank" rel="noopener noreferrer">Monofile case study</a>
               <a href="https://www.skills.sh/jjjardev/the-artifact-method" target="_blank" rel="noopener noreferrer">skills.sh listing &rarr;</a>
             </div>
@@ -297,11 +299,11 @@
         </div>
         <div class="skill-group">
           <h3>on-device-android/</h3>
-          <p class="sg-desc">Flutter apps with on-device ONNX inference and a pure-Dart tokenizer. Monofile adds Pyodide workers, per-app WebView sandboxes, and snapshot rollback.</p>
+          <p class="sg-desc">Flutter apps with on-device ONNX inference and a pure-Dart tokenizer. CubbiFile adds Pyodide workers, per-app WebView sandboxes, and snapshot rollback.</p>
         </div>
         <div class="skill-group">
           <h3>spec-and-agents/</h3>
-          <p class="sg-desc">HoardCore: FTS5 + dense ONNX (RRF k=60) with [V#N] audit. TAM: frozen spec to signed Monofile v1.0.0, author-run case study.</p>
+          <p class="sg-desc">HoardCore: FTS5 + dense ONNX (RRF k=60) with [V#N] audit. TAM: frozen spec to signed CubbiFile v1.0.0 (after Monofile), author-run case study.</p>
         </div>
         <div class="skill-group">
           <h3>production-linux/</h3>
@@ -367,8 +369,8 @@
           <div class="tl-node" aria-hidden="true"></div>
           <div class="tl-when">2026 &middot; dec</div>
           <div class="tl-body">
-            <h3>Monofile under TAM</h3>
-            <p>Monofile reached v1.5.0 signed sideloads, verified on a TECNO KL6 (Android 14), built under TAM from a frozen spec. Play release waits on name clearance, closed testing, and Pro billing.</p>
+            <h3>CubbiFile under TAM</h3>
+            <p>Monofile reached v1.5.0 signed sideloads, verified on a TECNO KL6 (Android 14), built under TAM from a frozen spec. It was then rebranded as CubbiFile 1.0.0 in a new repository (same logo, new app id), released publicly on GitHub with signed APK/AAB, and verified on device with 12 transferred apps; the Monofile repo is archived. Play release waits on name clearance, closed testing, and Pro billing.</p>
           </div>
         </li>
         <li class="tl-item">
@@ -376,7 +378,7 @@
           <div class="tl-when">2026 &middot; next</div>
           <div class="tl-body">
             <h3>Paper in preparation</h3>
-            <p>The HiliSenti paper is in preparation. Monofile&rsquo;s Play launch gates are next: name clearance, closed testing, and Pro billing.</p>
+            <p>The HiliSenti paper is in preparation. CubbiFile&rsquo;s Play launch gates are next: name clearance, closed testing, and Pro billing.</p>
           </div>
         </li>
       </ol>
