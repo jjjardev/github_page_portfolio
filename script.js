@@ -52,7 +52,9 @@ var rm=window.matchMedia&&window.matchMedia("(prefers-reduced-motion: reduce)").
   var phrases=[
     "Filipino NLP · on-device AI · agent tooling",
     "curated data → fine-tuned model → INT8 → phone app.",
-    "frozen spec → build → verified on a real device."
+    "TAM: frozen spec → build → verified on a real device.",
+    "HoardCore: local SQLite research memory for agents.",
+    "CubbiFile: offline single-file apps with private SQLite."
   ];
   var pi=0,ci=phrases[0].length,del=true;
   setTimeout(function step(){
