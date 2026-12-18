@@ -50,7 +50,7 @@ var rm=window.matchMedia&&window.matchMedia("(prefers-reduced-motion: reduce)").
   var el=document.getElementById("typed");
   if(!el||rm)return;
   var phrases=[
-    "Filipino NLP · on-device AI · agent tooling",
+    "Filipino NLP · on-device AI · CubbiFile · TAM · HoardCore",
     "curated data → fine-tuned model → INT8 → phone app.",
     "TAM: frozen spec → build → verified on a real device.",
     "HoardCore: local SQLite research memory for agents.",
